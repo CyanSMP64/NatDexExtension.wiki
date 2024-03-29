@@ -1,2 +1,3 @@
+## v1.1.0
 If the opponent's Pokémon with Synchronize burns your Pokémon using Flamethrower, their ability will be revealed via pop-up.
-[clip](https://clips.twitch.tv/ProductiveResilientOrangeDxCat-nomSxXg9tbuByuJe)
+[Clip](https://clips.twitch.tv/ProductiveResilientOrangeDxCat-nomSxXg9tbuByuJe)
