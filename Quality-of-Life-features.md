@@ -4,6 +4,8 @@
 - The randomizer will natively scale the levels up to as high as 60%
 - Increased bag space from 30 (Emerald)/42 (FireRed) items to 120.
 - Hidden items will sparkle when you get close.
+- The options menu has an option to turn off in-game BGM
+- Faster battle engine
 
 ## Emerald
 
