@@ -1,3 +1,6 @@
 ## v1.1.0
-\*\*Fixed internally\*\* If an opponent's Pokémon with Synchronize inflicts burn, poison or paralysis on your Pokémon, their ability will be revealed via pop-up.
+- \*\*Fixed internally\*\* If an opponent's Pokémon with Synchronize inflicts burn, poison or paralysis on your Pokémon, their ability will be revealed via pop-up.
 [Clip](https://clips.twitch.tv/ProductiveResilientOrangeDxCat-nomSxXg9tbuByuJe)
+
+- Type: Null can evolve into WHAT??!! 
+  - ![image](https://github.com/CyanSMP64/NatDexExtension/assets/48017633/81b1e248-f2cb-4d02-b2e9-d64de8e7bf75)
