@@ -16,12 +16,13 @@ General changes:
 
 FireRed changes:
 - You will now receive a Premier Ball each time you purchase 10 or more Poké Balls at once
+- Add a deliberate crash at the start of the game to punish users using original Tracker settings
 
 Emerald changes:
 - Remove warp to Mossdeep City upon healing by talking to Mom
 
 Tracker extension changes:
-- Update random evo data, thanks Moddl for the data
+- Update random evolution data, thanks Moddl for the data
 - [mGBA] Add missing type resources
 - Fix incorrect supporting version check
 
