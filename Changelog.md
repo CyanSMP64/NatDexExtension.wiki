@@ -1,3 +1,33 @@
+# v1.1.1
+April 21, 2024
+
+General changes:
+- The following evolution methods have been changed:
+```
+ - Sliggoo-H -> Goodra-H | Level 40 -> Level 50
+```
+- Fishing guarantees encounters
+- Add all gender difference sprites
+- Add shiny sprites for Castform
+- Add ability pop-up for Hyper Cutter, Clear Body and White Smoke preventing Intimidate
+- Add ability pop-up for Limber preventing paralysis by Zap Cannon
+- Add ability pop-ups for Limber, Water Veil and Immunity preventing status by Synchronize
+- Fix [Synchronize Pop-Up Glitch](https://clips.twitch.tv/ProductiveResilientOrangeDxCat-nomSxXg9tbuByuJe)
+
+FireRed changes:
+- You will now receive a Premier Ball each time you purchase 10 or more Poké Balls at once
+
+Emerald changes:
+- Remove warp to Mossdeep City upon healing by talking to Mom
+
+Tracker extension changes:
+- Update random evo data, thanks Moddl for the data
+- [mGBA] Add missing type resources
+- Fix incorrect supporting version check
+
+Randomizer changes:
+- Add regional forms to Limit Pokémon tab
+
 # v1.1.0
 March 28, 2024
 
