@@ -23,8 +23,8 @@ Emerald changes:
 
 Tracker extension changes:
 - Update random evolution data, thanks Moddl for the data
-- [mGBA] Add missing type resources
-- Fix incorrect supporting version check
+- [mGBA] Add missing type resources [#1](https://github.com/CyanSMP64/NatDexExtension/pull/1)
+- Fix incorrect supporting version check [#2](https://github.com/CyanSMP64/NatDexExtension/pull/2)
 
 Randomizer changes:
 - Add regional forms to Limit Pokémon tab
