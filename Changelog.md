@@ -1,3 +1,18 @@
+# v1.1.2
+April 25, 2024
+
+General changes:
+- The following evolution methods have been changed:
+```
+ - Cherubi -> Cherrim   | Level 25 (Male only)   -> Level 25
+ - Cherubi -> Cherrim-S | Level 25 (Female only) -> None
+```
+
+Tracker extension changes:
+- Fix Snorunt and Dusclops evolution methods
+- Show version number on the winning screen
+  - It is recommended to send a screenshot showing this screen when posting for Hall of Fame
+
 # v1.1.1
 April 21, 2024
 
