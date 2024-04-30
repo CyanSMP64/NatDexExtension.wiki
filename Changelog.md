@@ -1,3 +1,21 @@
+# v1.1.3
+April 30, 2024
+
+General changes:
+
+- Going forward, Smart AI patches for Super Kaizo will not be compatible with Nat. Dex. This is because of the following new feature:
+- **Super Kaizo mode**
+  - At the start of the game you will be prompted by Mom to optionally enable it
+  - All trainers have Smart AI
+  - Hidden item events and sparkles are deactivated, excluding the ones in dungeons (except renewable hidden items), and the ones prior to Roxanne (Emerald) and Mt. Moon (FireRed)
+  - Seashore House (Emerald) and every room on the S.S. Anne with Trainers (FireRed) are blocked off.
+  - (FireRed) Route 25 and Route 24 post Nugget Bridge are blocked off until the player has received the Cascade Badge
+  - (FireRed) Celadon Game Corner is blocked off until the player has received the Rainbow Badge
+
+Tracker extension changes:
+
+- Fix Emerald not tracking the enemy's Truant
+
 # v1.1.2
 April 25, 2024
 
