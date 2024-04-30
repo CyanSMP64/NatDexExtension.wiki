@@ -1,3 +1,6 @@
+## v1.1.0 to v1.1.2
+- \*\*Fixed internally\*\* The tracker does not track the enemy's Truant in Emerald
+
 ## v1.1.0
 - \*\*Fixed internally\*\* If an opponent's Pokémon with Synchronize inflicts burn, poison or paralysis on your Pokémon, their ability will be revealed via pop-up.
 [Clip](https://clips.twitch.tv/ProductiveResilientOrangeDxCat-nomSxXg9tbuByuJe)
