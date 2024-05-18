@@ -1,5 +1,5 @@
 ## v1.1.3
-- After defeating Erika, she gives TM19 and says it contains "GIGA DRAIN", as per the vanilla text. Check your bag for what TM19 actually contains.
+- After defeating Erika, she gives TM19 and incorrectly says it contains "GIGA DRAIN", as per the vanilla text. Check your bag for what TM19 actually contains.
 
 ## v1.1.0 to v1.1.2
 - \*\*Fixed internally\*\* The tracker does not track the enemy's Truant in Emerald
