@@ -6,7 +6,7 @@
 - Hidden items will sparkle when you get close.
 - The options menu has an option to turn off in-game BGM
 - Faster battle engine
-- Fishing guarantees encounters
+- Faster fishing
 
 ## Emerald
 
