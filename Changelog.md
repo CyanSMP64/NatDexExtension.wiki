@@ -39,7 +39,7 @@ General changes:
 ```
  - Sliggoo-H -> Goodra-H | Level 40 -> Level 50
 ```
-- Fishing guarantees encounters
+- Faster fishing
 - Add all gender difference sprites
 - Add shiny sprites for Castform
 - Add ability pop-up for Hyper Cutter, Clear Body and White Smoke preventing Intimidate
