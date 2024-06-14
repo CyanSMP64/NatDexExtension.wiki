@@ -7,3 +7,4 @@
   - [Gen VII and beyond](https://www.pokecommunity.com/threads/ds-style-gen-vii-and-beyond-pok%C3%A9mon-sprite-repository-in-64x64.368703/)
   - [Dynamic Pokémon Expansion (Master and Unbound branches)](https://github.com/Skeli789/Dynamic-Pokemon-Expansion)
   - [Gen 9 sprites on Whack A Hack](https://whackahack.com/foro/threads/9-gen-sprites.67492/)
+- PikalaxALT and ProjectRevoTPP - The Inigen tool originally written for [Pokémon Emerald EX Speedchoice](https://github.com/RevoSucks/pokeemerald-ex-speedchoice)
