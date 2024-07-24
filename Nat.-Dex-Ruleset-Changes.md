@@ -6,6 +6,8 @@
   - Example:
    ![image](https://github.com/CyanSMP64/pokeemerald/assets/48017633/3a3b5234-dbb3-4fda-9114-a8d2db21be59)
   - NOTE: Having a Pokémon as a favourite only counts for that specific form. For example, if you have Arcanine as a favourite, this only applies to Kantonian Arcanine, not Hisuian Arcanine. You may have multiple forms as favourites.
+
+Edit 24/Jul/24: Super Kaizo BST limit was increased to 599
 ## List of banned Pokémon in Standard and Ultimate
 Mewtwo, Lugia, Ho-Oh, Slaking, Kyogre, Groudon, Rayquaza, Dialga, Palkia, Regigigas, Giratina, Arceus, Reshiram, Zekrom, Kyurem, Xerneas, Yveltal, Solgaleo, Lunala, Zacian, Zamazenta, Eternatus, Koraidon, Miraidon, Mewtwo-X, Mewtwo-Y, Tyranitar-M, Salamence-M, Metagross-M, Latias-M, Latios-M, Garchomp-M, Diancie-M, Rayquaza-M, Kyogre-P, Groudon-P, Dialga-O, Palkia-O, Giratina-O, Kyurem-W, Kyurem-B, Zygarde-C, Hoopa-U, Necrozma-DM, Necrozma-DW, Necrozma-U, Zacian-C, Zamazenta-C, Eternatus-E, Calyrex-I, Calyrex-S, Palafin-H, Terapagos-S
 
@@ -14,5 +16,3 @@ All of the above, plus:
 
 Dragonite, Mew, Tyranitar, Celebi, Salamence, Metagross, Latias, Latios, Jirachi, Deoxys, Garchomp, Heatran, Manaphy, Darkrai, Shaymin, Victini, Hydreigon, Landorus, Meloetta, Genesect, Goodra, Zygarde, Diancie, Hoopa, Volcanion, Kommo-o, Necrozma, Magearna, Marshadow, Zeraora, Melmetal, Dragapult, Zarude, Baxcalibur, Archaludon, Pecharunt, Venusaur-M, Charizard-X, Charizard-Y, Blastoise-M, Alakazam-M, Gengar-M, Pinsir-M, Gyarados-M, Aerodactyl-M, Ampharos-M, Steelix-M, Scizor-M, Heracross-M, Houndoom-M, Sceptile-M, Blaziken-M, Swampert-M, Gardevoir-M, Aggron-M, Lucario-M, Gallade-M, Goodra-H, Deoxys-A, Deoxys-D, Deoxys-S, Shaymin-S, Landorus-T, Meloetta-P, Greninja-A, Wishiwashi-S, Terapagos-T
 
-
-Edit 24/Jul/24: Super Kaizo BST limit was increased to 599
