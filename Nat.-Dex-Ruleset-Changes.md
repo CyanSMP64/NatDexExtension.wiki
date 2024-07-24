@@ -13,3 +13,6 @@ Mewtwo, Lugia, Ho-Oh, Slaking, Kyogre, Groudon, Rayquaza, Dialga, Palkia, Regigi
 All of the above, plus:
 
 Dragonite, Mew, Tyranitar, Celebi, Salamence, Metagross, Latias, Latios, Jirachi, Deoxys, Garchomp, Heatran, Manaphy, Darkrai, Shaymin, Victini, Hydreigon, Landorus, Meloetta, Genesect, Goodra, Zygarde, Diancie, Hoopa, Volcanion, Kommo-o, Necrozma, Magearna, Marshadow, Zeraora, Melmetal, Dragapult, Zarude, Baxcalibur, Archaludon, Pecharunt, Venusaur-M, Charizard-X, Charizard-Y, Blastoise-M, Alakazam-M, Gengar-M, Pinsir-M, Gyarados-M, Aerodactyl-M, Ampharos-M, Steelix-M, Scizor-M, Heracross-M, Houndoom-M, Sceptile-M, Blaziken-M, Swampert-M, Gardevoir-M, Aggron-M, Lucario-M, Gallade-M, Goodra-H, Deoxys-A, Deoxys-D, Deoxys-S, Shaymin-S, Landorus-T, Meloetta-P, Greninja-A, Wishiwashi-S, Terapagos-T
+
+
+Edit 24/Jul/24: Super Kaizo BST limit was increased to 599
