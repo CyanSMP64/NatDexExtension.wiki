@@ -2,11 +2,11 @@
 
 - The sound of a bell ringing can be heard when Pickup activates. reimiDinkdonk
 - The randomizer will natively scale the levels up to as high as 60%
-- Increased bag space from 30 (Emerald)/42 (FireRed) items to 120.
-- Hidden items will sparkle when you get close.
-- The options menu has an option to turn off in-game BGM
+- Increased bag space from 30 (Emerald)/42 (FireRed) items to 120 (v1.1.0+)/60 (v1.0.x)
+- Hidden items will sparkle when you get close. (v1.1.0+)
+- The options menu has an option to turn off in-game BGM (v1.0.2+)
 - Faster battle engine
-- Faster fishing
+- Faster fishing (v1.1.1+)
 
 ## Emerald
 
