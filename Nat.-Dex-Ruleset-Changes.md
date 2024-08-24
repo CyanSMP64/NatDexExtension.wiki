@@ -1,6 +1,6 @@
 # [Read the official IronMON Rules first](http://ironmon.gg/), as well as the version specific rules for [FireRed](https://gist.github.com/UTDZac/a147c497424dfbd537d8c4b0c22b5621#fire-red--leaf-green) and [Emerald](https://gist.github.com/UTDZac/a147c497424dfbd537d8c4b0c22b5621#ruby--sapphire--emerald)!!
 
-- BST limit for **Kaizo, Survival and Super Kaizo** is 599 including legendaries, Huge/Pure Power BST limit is 420 inclusive. 600+ BST mons may be obtained only through evolution, except for 601+ BST legendaries. For example, a Cosmoem could evolve into a Mega Gallade, but not a Mewtwo. (The randomizer will prevent this from happening anyway)
+- BST limit for **Kaizo, Survival and Super Kaizo** is 599 including legendaries. For Pokémon with banned abilities, this limit is 420 inclusive. 600+ BST mons may be obtained only through evolution, except for 601+ BST legendaries. For example, a Cosmoem could evolve into a Mega Gallade, but not a Mewtwo. (The randomizer will prevent this from happening anyway)
   - If playing **Standard or Ultimate**, the BST limit is 640 inclusive, and the Legendary evolution exception does not apply. Go ahead and acquire a legal Arceus by evolving a Vigoroth
 - You may have up to 9 favourites up to 599 BST in **Kaizo, Survival and Super Kaizo**, or 640 BST in **Standard and Ultimate**. However, because the Tracker only shows 3 favourites, you may use the Welcome Message to show the rest.
   - Example:
