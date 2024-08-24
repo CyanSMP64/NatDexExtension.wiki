@@ -1,6 +1,9 @@
 ## v1.1.3
 - \*\*Fixed internally\*\* After defeating Erika, she gives TM19 and incorrectly says it contains "GIGA DRAIN", as per the vanilla text. Check your bag for what TM19 actually contains.
 
+## v1.1.0 to v1.1.3
+- \*\*Fixed internally\*\* Hidden item sparkles will not activate while Surfing.
+
 ## v1.1.0 to v1.1.2
 - The tracker does not track the enemy's Truant in Emerald
 
