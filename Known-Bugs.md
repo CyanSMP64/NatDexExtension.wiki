@@ -6,6 +6,7 @@
 
 ## v1.1.0 to v1.1.2
 - The tracker does not track the enemy's Truant in Emerald
+- In the end credits of FireRed, Pikachu's enlarged sprites use the incorrect colour palette.
 
 ## v1.1.0
 - If an opponent's Pokémon with Synchronize inflicts burn, poison or paralysis on your Pokémon, their ability will be revealed via pop-up.
