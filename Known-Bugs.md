@@ -4,6 +4,7 @@
 ## v1.1.0 to v1.1.3
 - \*\*Fixed internally\*\* Hidden item sparkles will not activate while Surfing.
 - \*\*Fixed internally\*\* In FireRed, a hidden item sparkle trigger at Canyon Entrance freezes the game.
+- \*\*Fixed internally\*\* When Leech Seed interacts with Liquid Ooze, the wrong Pokémon's ability will be revealed via pop-up.
 
 ## v1.1.0 to v1.1.2
 - The tracker does not track the enemy's Truant in Emerald
