@@ -5,7 +5,9 @@
 ## v1.1.0 to v1.1.3
 - \*\*Fixed internally\*\* Hidden item sparkles will not activate while Surfing.
 - \*\*Fixed internally\*\* In FireRed, a hidden item sparkle trigger at Canyon Entrance freezes the game.
-- \*\*Fixed internally\*\* When Leech Seed interacts with Liquid Ooze, the wrong Pokémon's ability will be revealed via pop-up.
+- \*\*Fixed internally\*\* When Leech Seed interacts with Liquid Ooze, the wrong Pokémon's Ability will be revealed via pop-up.
+- Intimidate will be revealed via pop-up despite nothing happening due to the target being behind a Substitute.
+  - Todo: Investigate other Abilities that may have this effect.
 - When Thunderbolt is used, the sound of the move may get stuck playing infinitely until the game is rebooted via either a soft or hard reset. [Clip](https://clips.twitch.tv/ChillyPeacefulDinosaurMVGame-v7zfogfi_ihKu8Rp)
   - [This glitch also exists in every vanilla Gen 3 game.](https://bulbapedia.bulbagarden.net/wiki/List_of_battle_glitches_in_Generation_III#Stuck_audio_bug) I have put this up here only due to being reported multiple times. At the time of writing, there is no known fix to this.
 
@@ -14,10 +16,7 @@
 - In the end credits of FireRed, Pikachu's enlarged sprites use the incorrect colour palette.
 
 ## v1.1.0
-- If an opponent's Pokémon with Synchronize inflicts burn, poison or paralysis on your Pokémon, their ability will be revealed via pop-up.
+- If an opponent's Pokémon with Synchronize inflicts burn, poison or paralysis on your Pokémon, their Ability will be revealed via pop-up.
 [Clip](https://clips.twitch.tv/ProductiveResilientOrangeDxCat-nomSxXg9tbuByuJe)
-
-- Incorrect random evolution data 
-  - ![image](https://github.com/CyanSMP64/NatDexExtension/assets/48017633/81b1e248-f2cb-4d02-b2e9-d64de8e7bf75)
-
+- The random evolution data in the tracker extension is incorrect.
 - In Emerald, healing by talking to Mom warps the player to Mossdeep City.
