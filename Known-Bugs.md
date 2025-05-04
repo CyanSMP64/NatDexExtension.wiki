@@ -7,7 +7,7 @@
 - \*\*Fixed internally\*\* In FireRed, a hidden item sparkle trigger at Canyon Entrance freezes the game.
 - \*\*Fixed internally\*\* When Leech Seed interacts with Liquid Ooze, the wrong Pokémon's Ability will be revealed via pop-up.
 - Intimidate will be revealed via pop-up despite nothing happening due to the target being behind a Substitute.
-  - Todo: Investigate other Abilities that may have this effect.
+  - Todo: Investigate if other Abilities have this effect.
 
 ## v1.0.0 to v1.1.3
 - When Thunderbolt is used, the sound of the move may get stuck playing infinitely until the game is rebooted via either a soft or hard reset. [Clip](https://clips.twitch.tv/ChillyPeacefulDinosaurMVGame-v7zfogfi_ihKu8Rp)
