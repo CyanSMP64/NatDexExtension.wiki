@@ -6,6 +6,8 @@
 - \*\*Fixed internally\*\* Hidden item sparkles will not activate while Surfing.
 - \*\*Fixed internally\*\* In FireRed, a hidden item sparkle trigger at Canyon Entrance freezes the game.
 - \*\*Fixed internally\*\* When Leech Seed interacts with Liquid Ooze, the wrong Pokémon's Ability will be revealed via pop-up.
+- \*\*Fixed internally\*\* In FireRed, using a Stone to evolve a Charjabug will crash the game after the "THUNDERSTONE was used on Charjabug" screen appears.
+  - As a temporary solution, you can avoid a crash by mashing A fast enough that the "THUNDERSTONE was used on Charjabug" screen gets skipped and Charjabug's sprite does not appear. It is highly recommended to create a save state before using the Stone, and to set up a key or button to autofire the A button.
 - Intimidate will be revealed via pop-up despite nothing happening due to the target being behind a Substitute.
   - Todo: Investigate if other Abilities have this effect.
 
