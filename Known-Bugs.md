@@ -9,7 +9,6 @@
 - \*\*Fixed internally\*\* In FireRed, using a Stone to evolve a Charjabug will crash the game after the "THUNDERSTONE was used on Charjabug" screen appears.
   - As a temporary solution, you can avoid a crash by mashing A fast enough that the "THUNDERSTONE was used on Charjabug" screen gets skipped and Charjabug's sprite does not appear. It is highly recommended to create a save state before using the Stone, and to set up a key or button to autofire the A button.
 - Intimidate will be revealed via pop-up despite nothing happening due to the target being behind a Substitute.
-  - Todo: Investigate if other Abilities have this effect.
 
 ## v1.0.0 to v1.1.3
 - When Thunderbolt is used, the sound of the move may get stuck playing infinitely until the game is rebooted via either a soft or hard reset. [Clip](https://clips.twitch.tv/ChillyPeacefulDinosaurMVGame-v7zfogfi_ihKu8Rp)
