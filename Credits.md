@@ -10,6 +10,7 @@
 - PikalaxALT and ProjectRevoTPP - The Inigen tool originally written for [Pokémon Emerald EX Speedchoice](https://github.com/RevoSucks/pokeemerald-ex-speedchoice)
 - [leParagon](https://www.deviantart.com/leparagon) - Sword/Shield icon sprites
 - [Ezerart](https://www.deviantart.com/ezerart) - Scarlet/Violet icon sprites
+- Pokémon Showdown - Gen 6-9 cries
 
 Special thanks to my playtesters:
 - Isshaku
