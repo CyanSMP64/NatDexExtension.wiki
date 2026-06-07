@@ -77,7 +77,7 @@ General changes:
   - Pumpkaboo-Small, -Large, -Super, Gourgeist-Small, -Large, -Super
   - Lycanroc-Midnight, -Dusk
   - Eternamax Eternatus
-    - This Pokémon is purely a joke, and is restricted by the Randomizer RNQS files. You can optionally allow this Pokémon to appear if you're a masochist.
+    - This Pokémon is purely a joke, and is restricted by the Randomizer RNQS files. You can optionally allow this Pokémon to appear if you're a daredevil.
 - Update learnsets of Indigo Disk returning Pokémon
 - Draining Kiss now heals back 75% of the damage dealt.
 - Increased bag space even more, from 60 to 120
