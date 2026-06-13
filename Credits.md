@@ -1,3 +1,5 @@
+WIP - v1.2.0 credits todo
+
 - PRET [pokeemerald](https://github.com/pret/pokeemerald) and [pokefirered](https://github.com/pret/pokefirered) contributors
 - RH Hideout [pokeemerald-expansion](https://github.com/rh-hideout/pokeemerald-expansion) contributors
 - Contributors to the following sprite resources
