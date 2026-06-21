@@ -1,17 +1,17 @@
 ## v1.1.3
-- \*\*Fixed internally\*\* After defeating Erika, she gives TM19 and erroneously says it contains "GIGA DRAIN", as per the vanilla text. Check your bag for what TM19 actually contains.
-- \*\*Fixed internally\*\* If Super Kaizo mode is enabled, the hidden items in Petalburg Woods pre-Roxanne will sparkle but cannot be picked up; only the hidden items post-Roxanne can be picked up.
+- After defeating Erika, she gives TM19 and erroneously says it contains "GIGA DRAIN", as per the vanilla text. Check your bag for what TM19 actually contains.
+- If Super Kaizo mode is enabled, the hidden items in Petalburg Woods pre-Roxanne will sparkle but cannot be picked up; only the hidden items post-Roxanne can be picked up.
 
 ## v1.1.0 to v1.1.3
-- \*\*Fixed internally\*\* Hidden item sparkles will not activate while Surfing.
-- \*\*Fixed internally\*\* In FireRed, a hidden item sparkle trigger at Canyon Entrance freezes the game.
-- \*\*Fixed internally\*\* When Leech Seed interacts with Liquid Ooze, the wrong Pokémon's Ability will be revealed via pop-up.
-- \*\*Fixed internally\*\* In FireRed, using a Stone to evolve a Charjabug will crash the game after the "THUNDERSTONE was used on Charjabug" screen appears.
+- Hidden item sparkles will not activate while Surfing.
+- In FireRed, a hidden item sparkle trigger at Canyon Entrance freezes the game.
+- When Leech Seed interacts with Liquid Ooze, the wrong Pokémon's Ability will be revealed via pop-up.
+- In FireRed, using a Stone to evolve a Charjabug will crash the game after the "THUNDERSTONE was used on Charjabug" screen appears.
   - As a temporary solution, you can avoid a crash by mashing A fast enough that the "THUNDERSTONE was used on Charjabug" screen gets skipped and Charjabug's sprite does not appear. It is highly recommended to create a save state before using the Stone, and to set up a key or button to autofire the A button.
-- \*\*Fixed internally\*\* Intimidate will be revealed via pop-up despite nothing happening due to the target being behind a Substitute.
-- \*\*Fixed internally\*\* On Two Island and Seven Island, many of the warps that lead to the main maps lead to the wrong warp location, such as the Pokémon Center exit leading to the harbor entrance
+- Intimidate will be revealed via pop-up despite nothing happening due to the target being behind a Substitute.
+- On Two Island and Seven Island, many of the warps that lead to the main maps lead to the wrong warp location, such as the Pokémon Center exit leading to the harbor entrance
 
-## v1.0.0 to v1.1.3
+## v1.0.0 to present
 - When Thunderbolt is used, the sound of the move may get stuck playing infinitely until the game is rebooted via either a soft or hard reset. [Clip](https://clips.twitch.tv/ChillyPeacefulDinosaurMVGame-v7zfogfi_ihKu8Rp)
   - [This glitch also exists in every vanilla Gen 3 game.](https://bulbapedia.bulbagarden.net/wiki/List_of_battle_glitches_in_Generation_III#Stuck_audio_bug) I have put this up here only due to being reported multiple times. At the time of writing, there is no known fix to this.
 
