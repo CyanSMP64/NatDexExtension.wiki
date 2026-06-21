@@ -69,6 +69,8 @@ A Pokémon's PID is responsible for its nature, gender, Ability, Spinda spot pat
 
 <img width="240" height="160" alt="pokefirered_rev1-6" src="https://github.com/user-attachments/assets/fc83269b-122a-4a0b-b069-b89aed09c826" /> <img width="240" height="160" alt="pokefirered_rev1-7" src="https://github.com/user-attachments/assets/c1889526-8509-4186-8d76-7717dd741f29" />
 
+hacked shinies are not allowed in hof lol. come back when you win with a full odds shiny
+
 # Troubleshooting
 
 WIP
