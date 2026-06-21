@@ -1,3 +1,7 @@
+## v1.0.0 to present
+- When Thunderbolt is used, the sound of the move may get stuck playing infinitely until the game is rebooted via either a soft or hard reset. [Clip](https://clips.twitch.tv/ChillyPeacefulDinosaurMVGame-v7zfogfi_ihKu8Rp)
+  - [This glitch also exists in every vanilla Gen 3 game.](https://bulbapedia.bulbagarden.net/wiki/List_of_battle_glitches_in_Generation_III#Stuck_audio_bug) I have put this up here only due to being reported multiple times. At the time of writing, there is no known fix to this.
+
 ## v1.1.3
 - After defeating Erika, she gives TM19 and erroneously says it contains "GIGA DRAIN", as per the vanilla text. Check your bag for what TM19 actually contains.
 - If Super Kaizo mode is enabled, the hidden items in Petalburg Woods pre-Roxanne will sparkle but cannot be picked up; only the hidden items post-Roxanne can be picked up.
@@ -10,11 +14,6 @@
   - As a temporary solution, you can avoid a crash by mashing A fast enough that the "THUNDERSTONE was used on Charjabug" screen gets skipped and Charjabug's sprite does not appear. It is highly recommended to create a save state before using the Stone, and to set up a key or button to autofire the A button.
 - Intimidate will be revealed via pop-up despite nothing happening due to the target being behind a Substitute.
 - On Two Island and Seven Island, many of the warps that lead to the main maps lead to the wrong warp location, such as the Pokémon Center exit leading to the harbor entrance
-
-## v1.0.0 to present
-- When Thunderbolt is used, the sound of the move may get stuck playing infinitely until the game is rebooted via either a soft or hard reset. [Clip](https://clips.twitch.tv/ChillyPeacefulDinosaurMVGame-v7zfogfi_ihKu8Rp)
-  - [This glitch also exists in every vanilla Gen 3 game.](https://bulbapedia.bulbagarden.net/wiki/List_of_battle_glitches_in_Generation_III#Stuck_audio_bug) I have put this up here only due to being reported multiple times. At the time of writing, there is no known fix to this.
-
 
 ## v1.1.0 to v1.1.2
 - The tracker does not track the enemy's Truant in Emerald
