@@ -41,7 +41,7 @@ Edit 21/Jun/26: Add new rules specific to the v1.2.0 release
 ## List of banned Pokémon in Standard (v1.2.0+ only)
 **Mewtwo**, **Mewtwo-X**, **Mewtwo-Y**, _Mew_, **Lugia**, **Ho-Oh**, _Celebi_, **Kyogre**, **Kyogre-P**, **Groudon**, **Groudon-P**, **Rayquaza**, **Rayquaza-M**, _Jirachi_, _Deoxys_, _Deoxys-A_, _Deoxys-D_, _Deoxys-S_, **Dialga**, **Dialga-O**, **Palkia**, **Palkia-O**, **Giratina**, **Giratina-O**, _Phione_, _Manaphy_, _Darkrai_, **Darkrai-M**, _Shaymin_, _Shaymin-S_, **Arceus**, _Victini_, **Reshiram**, **Zekrom**, **Kyurem**, **Kyurem-W**, **Kyurem-B**, _Keldeo_, _Meloetta_, _Meloetta-P_, _Genesect_, **Xerneas**, **Yveltal**, _Zygarde_, _Zygarde-10_, **Zygarde-C**, **Zygarde-M**, _Diancie_, **Diancie-M**, _Hoopa_, **Hoopa-U**, _Volcanion_, _Cosmog_, _Cosmoem_, **Solgaleo**, **Lunala**, _Necrozma_, **Necrozma-DM**, **Necrozma-DW**, **Necrozma-U**, _Magearna_, **Magearna-M** _Marshadow_, _Zeraora_, **Zeraora-M**, _Meltan_, _Melmetal_, **Zacian**, **Zacian-C**, **Zamazenta**, **Zamazenta-C**, **Eternatus**, **Eternatus-E**, _Zarude_, _Calyrex_, **Calyrex-I**, **Calyrex-S**, **Koraidon**, **Miraidon**, _Terapagos_, _Terapagos-T_, **Terapagos-S**, _Pecharunt_
 
-Note: In Ultimate and harder, Pokémon listed here in _italics_ will have the Slow Exp. curve
+Note: In Ultimate and harder, all Pokémon in this list have the Slow Exp. curve
 
 ## List of banned Pokémon in Ultimate (v1.2.0+ only)
 All of the above, plus:
