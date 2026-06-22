@@ -3,9 +3,9 @@
 - The BST limit for banned Abilities such as Huge Power is increased to **420 inclusive**.
 - **(v1.2.0+ only)**
   - Standard and Ultimate IronMON
-    - The only banned Pokémon are those categorized as Strong Legendary or Mythical by [Serebii's Legendary Pokémon list](https://www.serebii.net/pokemon/legendary.shtml), unless obtained via an evolution. Sub-Legendaries are fine. Any Legendary/Mythical Pokémon 600 BST or below, **except Cosmoem** if playing Ultimate, may be chosen as the starter and used in a run.
+    - The only banned Pokémon are those categorized as **Strong Legendary or Mythical** by [Serebii's Legendary Pokémon list](https://www.serebii.net/pokemon/legendary.shtml), unless obtained via an evolution. Sub-Legendaries are fine. Any Legendary/Mythical Pokémon 600 BST or below, **except Cosmoem** if playing Ultimate, may be chosen as the starter and used in a run.
   - Kaizo and harder
-    - The only banned Pokémon are any Pokémon 600 BST or higher (unless obtained via an evolution), as well as those categorized as Strong Legendary or Mythical by [Serebii's Legendary Pokémon list](https://www.serebii.net/pokemon/legendary.shtml). Sub-Legendaries are fine. Any Legendary/Mythical Pokémon 600 BST or below, **except Cosmoem**, may be chosen as the starter and used in a run.
+    - The only banned Pokémon are **any Pokémon 600 BST or higher** (unless obtained via an evolution), as well as those categorized as **Strong Legendary or Mythical** by [Serebii's Legendary Pokémon list](https://www.serebii.net/pokemon/legendary.shtml). Sub-Legendaries are fine. Any Legendary/Mythical Pokémon 600 BST or below, **except Cosmoem**, may be chosen as the starter and used in a run.
   - Why only ban Cosmoem? Why not also ban Cosmog, Phione, Meltan, Calyrex?
     - Due to the new Legendary categorization, Cosmoem can now only evolve into high-BST restricted Legendaries when Exp Curves are standardized for "Strong Legendaries". Cosmog, on the other hand, can only evolve into base Calyrex (500 BST).
   - ([Evo Kaizo](https://pastebin.com/puyAqPyt))
@@ -41,6 +41,8 @@ Edit 21/Jun/26: Add new rules specific to the v1.2.0 release
 ## List of banned Pokémon in Standard (v1.2.0+ only)
 **Mewtwo**, **Mewtwo-X**, **Mewtwo-Y**, _Mew_, **Lugia**, **Ho-Oh**, _Celebi_, **Kyogre**, **Kyogre-P**, **Groudon**, **Groudon-P**, **Rayquaza**, **Rayquaza-M**, _Jirachi_, _Deoxys_, _Deoxys-A_, _Deoxys-D_, _Deoxys-S_, **Dialga**, **Dialga-O**, **Palkia**, **Palkia-O**, **Giratina**, **Giratina-O**, _Phione_, _Manaphy_, _Darkrai_, **Darkrai-M**, _Shaymin_, _Shaymin-S_, **Arceus**, _Victini_, **Reshiram**, **Zekrom**, **Kyurem**, **Kyurem-W**, **Kyurem-B**, _Keldeo_, _Meloetta_, _Meloetta-P_, _Genesect_, **Xerneas**, **Yveltal**, _Zygarde_, _Zygarde-10_, **Zygarde-C**, **Zygarde-M**, _Diancie_, **Diancie-M**, _Hoopa_, **Hoopa-U**, _Volcanion_, _Cosmog_, _Cosmoem_, **Solgaleo**, **Lunala**, _Necrozma_, **Necrozma-DM**, **Necrozma-DW**, **Necrozma-U**, _Magearna_, **Magearna-M** _Marshadow_, _Zeraora_, **Zeraora-M**, _Meltan_, _Melmetal_, **Zacian**, **Zacian-C**, **Zamazenta**, **Zamazenta-C**, **Eternatus**, **Eternatus-E**, _Zarude_, _Calyrex_, **Calyrex-I**, **Calyrex-S**, **Koraidon**, **Miraidon**, _Terapagos_, _Terapagos-T_, **Terapagos-S**, _Pecharunt_
 
+Note: In Ultimate and harder, Pokémon listed here in _italics_ will have the Slow Exp. curve
+
 ## List of banned Pokémon in Ultimate (v1.2.0+ only)
 All of the above, plus:
 
@@ -50,6 +52,8 @@ All of the above, plus:
 All of the above, plus:
 
 **Venusaur-M**, **Charizard-X**, **Charizard-Y**, **Blastoise-M**, _Alakazam-M_, _Gengar-M_, **Starmie-M**, _Pinsir-M_, **Gyarados-M**, **Aerodactyl-M**, _Dragonite_, **Dragonite-M**, **Meganium-M**, **Feraligatr-M**, **Ampharos-M**, **Steelix-M**, _Scizor-M_, _Heracross-M_, _Houndoom-M_, _Tyranitar_, **Tyranitar-M**, **Sceptile-M**, **Blaziken-M**, **Swampert-M**, **Gardevoir-M**, **Slaking**, **Aggron-M**, _Salamence_, **Salamence-M**, _Metagross_, **Metagross-M**, _Latias_, **Latias-M**, _Latios_, **Latios-M**, _Garchomp_, **Garchomp-M**, **Garchomp-Z**, **Lucario-M**, **Lucario-Z**, **Gallade-M**, _Heatran_, **Heatran-M**, **Regigigas**, **Emboar-M**, **Excadrill-M**, **Eelektross-M**, **Chandelure-M**, _Hydreigon_, _Landorus_, _Landorus-T_, **Chesnaught-M**, **Delphox-M**, **Greninja-M**, **Greninja-A**, **Pyroar-M**, **Floette-M**, _Barbaracle-M_, _Hawlucha-M_, _Goodra_, _Goodra-H_, **Wishiwashi-S**, **Golisopod-M**, _Kommo-o_, _Dragapult_, **Palafin-H**, **Glimmora-M**, _Baxcalibur_, **Baxcalibur-M**, _Archaludon_
+
+Note: None of the Pokémon in this list have the Slow Exp. curve
 
 ## List of banned Pokémon in Standard and Ultimate (v1.0.0 to v1.1.3 only)
 **Mewtwo**, **Lugia**, **Ho-Oh**, **Slaking**, **Kyogre**, **Groudon**, **Rayquaza**, **Dialga**, **Palkia**, **Regigigas**, **Giratina**, **Arceus**, **Reshiram**, **Zekrom**, **Kyurem**, **Xerneas**, **Yveltal**, **Solgaleo**, **Lunala**, **Zacian**, **Zamazenta**, **Eternatus**, **Koraidon**, **Miraidon**, **Mewtwo-X**, **Mewtwo-Y**, **Tyranitar-M**, **Salamence-M**, **Metagross-M**, **Latias-M**, **Latios-M**, **Garchomp-M**, **Diancie-M**, **Rayquaza-M**, **Kyogre-P**, **Groudon-P**, **Dialga-O**, **Palkia-O**, **Giratina-O**, **Kyurem-W**, **Kyurem-B**, **Zygarde-C**, **Hoopa-U**, **Necrozma-DM**, **Necrozma-DW**, **Necrozma-U**, **Zacian-C**, **Zamazenta-C**, **Eternatus-E**, **Calyrex-I**, **Calyrex-S**, **Palafin-H**, **Terapagos-S**
