@@ -1,6 +1,6 @@
 ## v1.2.0
 - The glitch Pokémon ?????????? may appear as a surfing encounter, up to level 96 **(Can't reproduce. If this happens to anyone, please report it by pinging me on the IronMON Discord, and sending the randomizer log file)**
-- BizHawk, or even your entire PC, will crash occasionally (tracker memory leak?)
+- BizHawk, or even your entire PC, may crash occasionally (tracker memory leak?)
 
 ## v1.0.0 to present
 - When Thunderbolt is used, the sound of the move may get stuck playing infinitely until the game is rebooted via either a soft or hard reset. [Clip](https://clips.twitch.tv/ChillyPeacefulDinosaurMVGame-v7zfogfi_ihKu8Rp)
