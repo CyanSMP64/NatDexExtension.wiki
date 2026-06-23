@@ -38,6 +38,10 @@ Edit 31/Aug/25: 600 BST starter Pokémon are now completely legal
 
 Edit 21/Jun/26: Add new rules specific to the v1.2.0 release
 
+# Complete Pokémon banlist
+
+### (Pokémon in _italics_ are soft-banned, as in you can't encounter them in the wild; if one of these Pokémon is one of the starter options you may choose it.)
+
 ## List of banned Pokémon in Standard (v1.2.0+ only)
 **Mewtwo**, **Mewtwo-X**, **Mewtwo-Y**, _Mew_, **Lugia**, **Ho-Oh**, _Celebi_, **Kyogre**, **Kyogre-P**, **Groudon**, **Groudon-P**, **Rayquaza**, **Rayquaza-M**, _Jirachi_, _Deoxys_, _Deoxys-A_, _Deoxys-D_, _Deoxys-S_, **Dialga**, **Dialga-O**, **Palkia**, **Palkia-O**, **Giratina**, **Giratina-O**, _Phione_, _Manaphy_, _Darkrai_, **Darkrai-M**, _Shaymin_, _Shaymin-S_, **Arceus**, _Victini_, **Reshiram**, **Zekrom**, **Kyurem**, **Kyurem-W**, **Kyurem-B**, _Keldeo_, _Meloetta_, _Meloetta-P_, _Genesect_, **Xerneas**, **Yveltal**, _Zygarde_, _Zygarde-10_, **Zygarde-C**, **Zygarde-M**, _Diancie_, **Diancie-M**, _Hoopa_, **Hoopa-U**, _Volcanion_, _Cosmog_, _Cosmoem_, **Solgaleo**, **Lunala**, _Necrozma_, **Necrozma-DM**, **Necrozma-DW**, **Necrozma-U**, _Magearna_, **Magearna-M** _Marshadow_, _Zeraora_, **Zeraora-M**, _Meltan_, _Melmetal_, **Zacian**, **Zacian-C**, **Zamazenta**, **Zamazenta-C**, **Eternatus**, **Eternatus-E**, _Zarude_, _Calyrex_, **Calyrex-I**, **Calyrex-S**, **Koraidon**, **Miraidon**, _Terapagos_, _Terapagos-T_, **Terapagos-S**, _Pecharunt_
 
@@ -62,5 +66,3 @@ Note: None of the Pokémon in this list have the Slow Exp. curve
 All of the above, plus:
 
 _Dragonite_, _Mew_, _Tyranitar_, _Celebi_, _Salamence_, _Metagross_, _Latias_, _Latios_, _Jirachi_, _Deoxys_, _Garchomp_, _Heatran_, _Manaphy_, _Darkrai_, _Shaymin_, _Victini_, _Hydreigon_, _Landorus_, _Meloetta_, _Genesect_, _Goodra_, _Zygarde_, _Diancie_, _Hoopa_, _Volcanion_, _Kommo-o_, _Necrozma_, _Magearna_, _Marshadow_, _Zeraora_, _Melmetal_, _Dragapult_, _Zarude_, _Baxcalibur_, _Archaludon_, _Pecharunt_, **Venusaur-M**, **Charizard-X**, **Charizard-Y**, **Blastoise-M**, _Alakazam-M_, _Gengar-M_, _Pinsir-M_, **Gyarados-M**, **Aerodactyl-M**, **Ampharos-M**, **Steelix-M**, _Scizor-M_, _Heracross-M_, _Houndoom-M_, **Sceptile-M**, **Blaziken-M**, **Swampert-M**, **Gardevoir-M**, **Aggron-M**, **Lucario-M**, **Gallade-M**, _Goodra-H_, _Deoxys-A_, _Deoxys-D_, _Deoxys-S_, _Shaymin-S_, _Landorus-T_, _Meloetta-P_, **Greninja-A**, **Wishiwashi-S**, _Terapagos-T_
-
-### (Pokémon in _italics_ are soft-banned, as in you can't encounter them in the wild; if one of these Pokémon is one of the starter options you may choose it.)
