@@ -1,5 +1,5 @@
 ## v1.2.0
-- The glitch Pokémon ?????????? may appear as a surfing encounter, up to level 96 **(Can't reproduce)**
+- The glitch Pokémon ?????????? may appear as a surfing encounter, up to level 96 **(Can't reproduce. If this happens to anyone, please report it by pinging me on the IronMON Discord, and sending the randomizer log file)**
 - BizHawk, or even your entire PC, will crash occasionally (tracker memory leak?)
 
 ## v1.0.0 to present
