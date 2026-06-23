@@ -1,6 +1,6 @@
 ## v1.2.0
 - The glitch Pokémon ?????????? may appear as a surfing encounter, up to level 96 **(Can't reproduce)**
-- BizHawk will freeze occasionally (memory leak?)
+- BizHawk, or even your entire PC, will crash occasionally (memory leak?)
 
 ## v1.0.0 to present
 - When Thunderbolt is used, the sound of the move may get stuck playing infinitely until the game is rebooted via either a soft or hard reset. [Clip](https://clips.twitch.tv/ChillyPeacefulDinosaurMVGame-v7zfogfi_ihKu8Rp)
