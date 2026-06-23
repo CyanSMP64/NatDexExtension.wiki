@@ -18,7 +18,7 @@
 - **(v1.0.0 to v1.1.3 only)**
   - BST limit for **Kaizo, Survival and Super Kaizo** is 599, or 600 for starter Pokémon, including legendaries. 600+ BST mons may be obtained through evolution, except for 601+ BST legendaries. For example, a Cosmoem could evolve into a Mega Gallade, but not a Mewtwo. (The randomizer will prevent this from happening anyway)
     - If playing **Standard or Ultimate**, the BST limit is 640 inclusive, and the Legendary evolution exception does not apply. Go ahead and acquire a legal Arceus by evolving a Vigoroth
-- You may have up to **9 favourites**. However, because the Tracker only shows 3 favourites, you may use the Welcome Message to show the rest.
+- You may have up to **9 favourites**. However, because the Tracker only shows 3 favourites, you may use the Welcome Message (or other means, such as a stream overlay) to show the rest.
   - Example:
    ![image](https://github.com/CyanSMP64/pokeemerald/assets/48017633/3a3b5234-dbb3-4fda-9114-a8d2db21be59)
   - **(v1.2.0+ only)** Your favourites can be up to 600 BST, and if you are playing **Standard or Ultimate**, any Pokémon above 600 BST that is not categorized as Strong Legendary or Mythical by [Serebii's Legendary Pokémon list](https://www.serebii.net/pokemon/legendary.shtml) is also allowed
