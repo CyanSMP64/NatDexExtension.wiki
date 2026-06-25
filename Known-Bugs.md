@@ -1,6 +1,6 @@
 ## v1.2.0
 - _(Fixed internally)_ Having the Static Ability in the lead slot can cause glitch Pokémon to appear in the wild while Surfing.
-- BizHawk, or even your entire PC, may crash occasionally (tracker memory leak?) **(Can't reproduce)**
+- BizHawk, or even your entire PC, may crash randomly (tracker memory leak?) **(Can't reproduce)**
 - Saveblock may randomly corrupt, causing the player name to glitch and your Pokémon to stop obeying and gain boosted Exp as if it were a traded Pokémon. **(Can't reproduce. I don't know any specifics on what causes this, so if this happens to anyone, please report it by pinging me on the IronMON Discord, and sending the randomizer log file and more specifics about your run, namely what you did to reproduce it)**
 
 ## v1.0.0 to present
