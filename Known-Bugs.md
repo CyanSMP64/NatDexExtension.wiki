@@ -1,7 +1,7 @@
 ## v1.2.0
 - _(Fixed internally)_ Having the Static Ability in the lead slot can cause glitch Pokémon to appear in the wild while Surfing.
-- BizHawk, or even your entire PC, may crash randomly (tracker memory leak?) **(Can't reproduce)**
-- Saveblock may randomly corrupt, causing the player name to glitch and your Pokémon to stop obeying and gain boosted Exp as if it were a traded Pokémon. **(Can't reproduce. I don't know any specifics on what causes this, so if this happens to anyone, please report it by pinging me on the IronMON Discord, and sending the randomizer log file and more specifics about your run, namely what you did to reproduce it)**
+- _(Fixed internally?)_ Saveblock may randomly corrupt when Fly is used from the Modern Mode HM menu, causing the player name or TID to glitch and your Pokémon to stop obeying and gain boosted Exp as if it were a traded Pokémon.
+- BizHawk, or even your entire PC, may crash randomly (tracker memory leak?) **(Can't reproduce, only one person has ever reported this)**
 
 ## v1.0.0 to present
 - When Thunderbolt is used, the sound of the move may get stuck playing infinitely until the game is rebooted via either a soft or hard reset. [Clip](https://clips.twitch.tv/ChillyPeacefulDinosaurMVGame-v7zfogfi_ihKu8Rp)
