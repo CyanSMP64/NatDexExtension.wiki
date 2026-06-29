@@ -1,3 +1,16 @@
+# v1.2.1
+June 29, 2026
+
+**General changes**:
+- Fix a bug that causes glitch Pokémon to appear in the wild while Surfing if your lead Pokémon has the Static Ability.
+
+**FireRed changes**:
+- Fix a bug that may corrupt your Trainer name or ID (resulting in Pokémon becoming disobedient and gaining boosted Exp) when using Fly from the HM menu in Modern mode after having opened the party menu at least once with no one in the party knowing Fly.
+
+**Emerald changes**:
+- Remove the nurse NPC in Petalburg Woods in favour of adding nurse NPCs in Route 104 South and Route 116.
+  - This reflects the new update to DrMaple's [Faster Emerald](https://github.com/DrMaple/Faster-Emerald/releases/tag/1.3.2) patch
+
 # v1.2.0
 June 21, 2026
 
