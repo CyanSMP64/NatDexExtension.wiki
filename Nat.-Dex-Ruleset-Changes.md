@@ -27,7 +27,7 @@
 
 - **Ultimate and harder**: HM moves are allowed to be used in battle, as long as the moves are not taught with the HM items.
 - **Kaizo and harder**: Changing Deoxys and Shaymin forms is allowed. However, the Move Reminder may only be used if they are in the form they started as.
-- Changing Hoopa's form into Hoopa Unbound is not allowed.
+- Changing Hoopa's form into Hoopa Unbound is not allowed in any ruleset.
 - **Survival IronMON**: If you have Cut on your moveset but don't have the HM01 yet, you cannot hold banned items until you have the HM01.
 - **Play the game however you like. Feel free to bend the rules in ways that make it more fun for you.**
   - Please note, however, that this may result in [Hall of Fame](https://docs.google.com/spreadsheets/d/1n57wetyqy9Pm4z8ZVo2kyWMCho30qRhZMxuNfK0K0XI/edit?usp=sharing) ineligibility depending on playstyle.
