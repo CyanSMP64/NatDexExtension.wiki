@@ -1,6 +1,6 @@
 ## v1.2.0
 - _(Fixed internally)_ Having the Static Ability in the lead slot can cause glitch Pokémon to appear in the wild while Surfing.
-- _(Fixed internally)_ If Fly is used from the HM menu in Modern HM mode after the party menu has been opened at least once, the Trainer name or ID may corrupt and your Pokémon will stop obeying and gain boosted Exp as if it were a traded Pokémon.
+- _(Fixed internally)_ If Fly is used from the HM menu in Modern HM mode after the party menu has been opened at least once and no one in the party knows Fly, the Trainer name or ID may corrupt and your Pokémon will stop obeying and gain boosted Exp as if it were a traded Pokémon.
 - BizHawk, or even your entire PC, may crash randomly (tracker memory leak?) **(Can't reproduce, only one person has ever reported this)**
 
 ## v1.0.0 to present
