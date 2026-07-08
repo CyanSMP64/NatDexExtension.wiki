@@ -1,3 +1,6 @@
+## v1.2.0 to v1.2.1
+- _(Fixed internally)_ Shadow Sneak erroneously displays as a non-contact move on the Tracker
+
 ## v1.2.0
 - _(Fixed internally)_ Having the Static Ability in the lead slot can cause glitch Pokémon to appear in the wild while Surfing.
 - _(Fixed internally)_ If Fly is used from the HM menu in Modern HM mode after the party menu has been opened at least once and no one in the party knows Fly, the Trainer name or ID may corrupt and your Pokémon will stop obeying and gain boosted Exp as if it were a traded Pokémon.
