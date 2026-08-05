@@ -1,5 +1,6 @@
 ## v1.2.0 to v1.2.1
 - _(Fixed internally)_ Shadow Sneak erroneously displays as a non-contact move on the Tracker
+- _(Fixed internally)_ The randomizer does not correctly copy Zygarde's moveset to Mega Zygarde due to an oversight
 
 ## v1.2.0
 - _(Fixed internally)_ Having the Static Ability in the lead slot can cause glitch Pokémon to appear in the wild while Surfing.
