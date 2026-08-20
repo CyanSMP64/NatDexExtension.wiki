@@ -27,7 +27,7 @@ If you're doing a more casual randomizer run, or Nuzlocke/Soul Link, it can be b
 - Select "Give X…", then "Give item XYZ…".
 - Choose any item using the D-pad, then press A to confirm
   - RIGHT/LEFT changes the increment of which UP/DOWN increases/decreases the value.
-  - The list of item IDs can be found here[todo: attach link to constants/items.h]. For example, Rare Candy is item 68.
+  - The list of item IDs can be found [here](https://github.com/CyanSMP64/pokeemerald/blob/20eadb6c307516a5454d66195c4ffacb57093033/include/constants/items.h). For example, Rare Candy is item 68.
 - Select the quantity, then press A to confirm
 
 <img width="240" height="160" alt="pokefirered_rev1-2" src="https://github.com/user-attachments/assets/11e20691-8ccb-40a6-ab2d-4f560599e87f" />
