@@ -5,9 +5,8 @@
 - _(Fixed internally)_ The randomizer does not correctly copy Zygarde's moveset to Mega Zygarde due to an oversight
 
 ## v1.2.0
-- _(Fixed internally)_ Having the Static Ability in the lead slot can cause glitch Pokémon to appear in the wild while Surfing.
-- _(Fixed internally)_ If Fly is used from the HM menu in Modern HM mode after the party menu has been opened at least once and no one in the party knows Fly, the Trainer name or ID may corrupt and your Pokémon will stop obeying and gain boosted Exp as if it were a traded Pokémon.
-- BizHawk, or even your entire PC, may crash randomly (tracker memory leak?) **(Can't reproduce, only one person has ever reported this)**
+- Having the Static Ability in the lead slot can cause glitch Pokémon to appear in the wild while Surfing.
+- If Fly is used from the HM menu in Modern HM mode after the party menu has been opened at least once and no one in the party knows Fly, the Trainer name or ID may corrupt and your Pokémon will stop obeying and gain boosted Exp as if it were a traded Pokémon.
 
 ## v1.0.0 to present
 - When Thunderbolt is used, the sound of the move may get stuck playing infinitely until the game is rebooted via either a soft or hard reset. [Clip](https://clips.twitch.tv/ChillyPeacefulDinosaurMVGame-v7zfogfi_ihKu8Rp)
