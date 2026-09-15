@@ -1,5 +1,5 @@
 ## v1.2.0 to v1.2.1
-- _(Fixed internally)_ In FireRed, you get softlocked after beating the game in the unskippable cutscene where Oak upgrades your Pokédex.
+- _(Fixed internally)_ In FireRed, you get softlocked in the cutscene where Oak upgrades your Pokédex after showing 60 or more Pokémon registered as caught.
   - As a temporary solution, you can escape the softlock by loading the game in [debug mode](https://github.com/CyanSMP64/NatDexExtension/wiki/Debug-menu), then warping back to Pallet Town using `Utilities` -> `Warp to map warp` -> Group `03` -> Map `00` -> Warp `02` after the cutscene ends.
 - _(Fixed internally)_ Shadow Sneak erroneously displays as a non-contact move on the Tracker
 - _(Fixed internally)_ The randomizer does not correctly copy Zygarde's moveset to Mega Zygarde due to an oversight
