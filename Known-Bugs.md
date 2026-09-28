@@ -1,3 +1,8 @@
+## v1.0.0 to present
+- When Thunderbolt is used, the sound of the move may get stuck playing infinitely until the game is rebooted via either a soft or hard reset. [Clip](https://clips.twitch.tv/ChillyPeacefulDinosaurMVGame-v7zfogfi_ihKu8Rp)
+  - Other moves such as Fire Blast are also known to have this effect, although not quite as jarringly.
+  - [This glitch also exists in every vanilla Gen 3 game.](https://bulbapedia.bulbagarden.net/wiki/List_of_battle_glitches_in_Generation_III#Stuck_audio_bug) I have put this up here only due to being reported multiple times. At the time of writing, there is no known fix to this.
+
 ## v1.2.0 to v1.2.1
 - _(Fixed internally)_ In FireRed, you get softlocked in the cutscene where Oak upgrades your Pokédex after showing 60 or more Pokémon registered as caught.
   - As a temporary solution, you can escape the softlock by saving and loading the game in [debug mode](https://github.com/CyanSMP64/NatDexExtension/wiki/Debug-menu), then warping back to Pallet Town using `Utilities` -> `Warp to map warp` -> Group `03` -> Map `00` -> Warp `02` after the cutscene ends.
@@ -8,10 +13,6 @@
 ## v1.2.0
 - Having the Static Ability in the lead slot can cause glitch Pokémon to appear in the wild while Surfing.
 - If Fly is used from the HM menu in Modern HM mode after the party menu has been opened at least once and no one in the party knows Fly, the Trainer name or ID may corrupt and your Pokémon will stop obeying and gain boosted Exp as if it were a traded Pokémon.
-
-## v1.0.0 to present
-- When Thunderbolt is used, the sound of the move may get stuck playing infinitely until the game is rebooted via either a soft or hard reset. [Clip](https://clips.twitch.tv/ChillyPeacefulDinosaurMVGame-v7zfogfi_ihKu8Rp)
-  - [This glitch also exists in every vanilla Gen 3 game.](https://bulbapedia.bulbagarden.net/wiki/List_of_battle_glitches_in_Generation_III#Stuck_audio_bug) I have put this up here only due to being reported multiple times. At the time of writing, there is no known fix to this.
 
 ## v1.1.3
 - After defeating Erika, she gives TM19 and erroneously says it contains "GIGA DRAIN", as per the vanilla text. Check your bag for what TM19 actually contains.
