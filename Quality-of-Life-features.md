@@ -27,7 +27,7 @@
 
 - An NPC in the top-left house of Oldale Town will maximize your Pokémon's friendship once during a run.
   - Please note that this is against the spirit of the challenge and should only be used if you're fully aware of this.
-- There are Nurses stationed in the overworld. She will only heal your Pokémon if none of the Pokémon in your party are poisoned.
+- There are Nurses stationed in the overworld. They will only heal your Pokémon if none of the Pokémon in your party are poisoned.
   - _v1.0.0-v1.2.0_: Located in Petalburg Woods
   - _v1.2.1+_: Located in Route 104 (south) and Route 116
 - _v1.2.0+_: You can run in Pacifidlog Town and on the bridges in Fortree City.
