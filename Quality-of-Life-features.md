@@ -25,13 +25,12 @@
 
 ## Emerald
 
-- An NPC in the top-left house of Oldale Town will maximize your Pokémon's friendship once during a run.
-  - Please note that this is against the spirit of the challenge and should only be used if you're fully aware of this.
 - There are Nurses stationed in the overworld. They will only heal your Pokémon if none of the Pokémon in your party are poisoned.
   - _v1.0.0-v1.2.0_: Located in Petalburg Woods
   - _v1.2.1+_: Located in Route 104 (south) and Route 116
 - _v1.2.0+_: You can run in Pacifidlog Town and on the bridges in Fortree City.
-- Every QoL change from [DrMaple's Faster Emerald patch](https://github.com/DrMaple/ironmon-patches/releases/latest)
+- Every QoL change from [DrMaple's Faster Emerald patch](https://github.com/DrMaple/Faster-Emerald/releases/latest)
+  - Hidden item markings are overridden by hidden item sparkles
 
 ## FireRed
 
@@ -42,6 +41,6 @@
   - Yellow indicates a room with Trainers
   - Blue indicates a room with a Trainer that sees you immediately as you enter. Avoid entering these rooms before the rival battle!
   - ![](https://i.postimg.cc/MZNkZP0d/pokefirered-rev1-0.png)
-- An NPC outside of Rock Tunnel will give you HM05 Flash.
+- An NPC outside of Rock Tunnel will hand out HM05 Flash.
 - Every QoL change from [DrMaple's Faster FireRed patch](https://github.com/DrMaple/Faster-FireRed/releases/latest)
   - Hidden item markings are overridden by hidden item sparkles
