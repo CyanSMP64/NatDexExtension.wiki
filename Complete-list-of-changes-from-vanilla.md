@@ -1,50 +1,69 @@
 WIP - v1.2.0 changes todo
 
 ## General
-- Expanded Pokémon roster, including forms
-  - Up to Scarlet/Violet DLC: The Teal Mask (v1.0.0+)
-  - Up to Scarlet/Violet DLC: The Indigo Disk (v1.1.0+)
+- Expanded Pokémon roster, including forms, up to:
+  - _v1.0.x_: Scarlet/Violet DLC: The Teal Mask
+  - _v1.1.x_: Scarlet/Violet DLC: The Indigo Disk
+  - _v1.2.0+_: Legends Z-A
 - Fairy type
-  - Fairy-type moves deal Special damage (v1.x.x)
+  - _v1.x.x_: Fairy-type moves deal Special damage
 - Updated type chart
   - Steel types take neutral damage from Ghost- and Dark-type moves
 - New moves
-  - Disarming Voice, Draining Kiss, Play Rough, Disarming Voice, Moonblast, Dazzling Gleam (v1.0.0+)
+  - _v1.0.0+_: Disarming Voice, Draining Kiss, Play Rough, Disarming Voice, Moonblast, Dazzling Gleam
+  - _v1.2.0+_: Air Slash, Shadow Sneak, Leaf Storm, Struggle Bug, Play Nice
 - Experience point yields updated
   - Scaled for balancing purposes
-  - Updated to US/UM (v1.0.x)
-  - Updated to Scarlet/Violet (v1.1.0+)
+  - _v1.0.x_: Updated to US/UM
+  - _v1.1.0+_: Updated to Scarlet/Violet
 - Level-up learnset levels updated to Scarlet/Violet
 - Base stats updated to Scarlet/Violet
 - Several cutscenes are removed or sped up
 - When a Repel runs out, there is a prompt to use another
 - The Safari Zone step limit was increased to 9999
-- Hidden items will sparkle when you get close to them. (v1.1.0+)
-  - Keep your eyes peeled; you can exit the map and re-enter if you missed them. Items that have already been picked up will not sparkle.
+- _v1.1.0+_: Hidden item sparkles
+   - _v1.1.x_: Sparkle once when the player gets close
+   - _v1.2.0+_: Sparkle continuously if on-screen until picked up
 - The sound of a bell ringing can be heard when Pickup activates. reimiDinkDonk
-- Increased the space of the Bag's Items pocket
-  - To 60 items (v1.0.x)
-  - To 120 items (v1.1.0+)
-- An in-game BGM toggle in the options menu (v1.0.2+)
+- Increased the space of the Bag's Items pocket to:
+  - _v1.0.x_: 60 items
+  - _v1.1.0+_: 120 items
+- _v1.0.2+_: An in-game BGM toggle in the options menu
 - Faster battle engine
-- Faster fishing (v1.1.1+)
+- _v1.1.1+_: Faster fishing
 - Pokémon battle sprites have been updated to the DS style (D/P/Pt/HG/SS/B/W/B2/W2)
   - As of v1.1.1, this includes every gender difference
 - Pokémon party menu sprites have been updated to the 3DS style (X/Y/OR/AS/S/M/US/UM)
 - Gen 1-5 legendaries have unique encounter music
 - New items
-  - Shiny Stone, Dusk Stone, Dawn Stone, Ice Stone, Fairy Feather (v1.0.0+)
-  - Linking Cord, Razor Claw, Razor Fang, Dubious Disc (v1.1.0+)
-- Held items that usually allow Pokémon to evolve through trade or by level-up, double as evolution stones, like in Pokémon Legends: Arceus. (v1.1.0+)
-- Impossible evolutions changed (see the [list of evolution methods as of v1.1.3](https://raw.githubusercontent.com/CyanSMP64/pokeemerald/276540c62df4a093e94bbba4b0a9b95ba78b0d21/src/data/pokemon/evolution.h))
-- Every Pokémon gets at least one new move on evolution (every version except v1.0.2)
+  - _v1.0.0+_: Shiny Stone, Dusk Stone, Dawn Stone, Ice Stone, Fairy Feather
+  - _v1.1.0+_: Linking Cord, Razor Claw, Razor Fang, Dubious Disc
+  - _v1.2.0+_: X Sp. Def
+  - _v1.2.0+_: Regional Mineral
+    - When held by a certain Pokémon, this item enables them to undergo an evolution into their regional form instead of their native form. The item is consumed upon evolution.
+    - The Pokémon that can utilize this item include: Pikachu, Exeggcute, Cubone, Koffing, Quilava, Mime Jr., Dewott, Petilil, Rufflet, Goomy, Bergmite, Dartrix
+- New key items
+  - _v1.2.0+_: Gracidea
+    - Can be obtained in the Berry Master's house (Emerald) or in the Four Island Pokémon Center (FireRed) if you have a Shaymin in your party.
+    - Transforms a Shaymin into its Sky Forme if it is not frozen.
+  - _v1.2.0+_: Prison Bottle
+    - Can be obtained in any Poké Mart if you have a Hoopa in your party.
+    - Transforms a Hoopa Confined into Hoopa Unbound or vice versa.
+  - _v1.2.2+_: Accelerator
+    - You will start the game with the Accelerator in your bag. It functions as a toggle to make the game run at double speed, in a similar vein to the Gen IV 60 FPS patches.
+    - Some scenes, such as the title screen, end credits, and Berry Blender mini-game are not affected by the Accelerator.
+    - Note: This is known to cause lag spikes in some NPC-heavy areas of the overworld.
+- _v1.1.0+_: Held items that usually allow Pokémon to evolve through trade or by level-up, double as evolution stones, like in Pokémon Legends: Arceus.
+- Impossible evolutions changed (see the [list of evolution methods as of v1.2.1](https://raw.githubusercontent.com/CyanSMP64/pokeemerald/ba22809220004ee277eb1f3cff7703e6caacb783/src/data/pokemon/evolution.h))
+- _v1.0.0-v1.0.1; v1.1.0+_: Every Pokémon gets at least one new move on evolution
   - As of v1.1.0, this is handled by a randomizer setting.
-- In-game option for instant text (v1.0.2+)
-  - Attempting to select the instant text option in the randomizer will cause the game to crash. This is an intentional measure to stop IronMON players from trying to use settings files from the core Tracker rather than the ones designed for Nat. Dex.
-- Move and ability names are modernized. (v1.0.2+)
-- Ability pop-ups in battle à la Black/White. (v1.1.0+)
-- Moon Stones can be sold (v1.1.0+)
-- Super Kaizo mode (v1.1.3+)
+- _v1.0.2+_: In-game option for instant text
+  - _v1.0.0-v1.1.3_: Attempting to select the instant text option in the randomizer will cause the game to crash. This is an intentional measure to stop IronMON players from trying to use settings files from the core Tracker rather than the ones designed for Nat. Dex.
+  - _v1.2.0+_: Instant text option was removed from the randomizer
+- _v1.0.2+_: Move and ability names are modernized.
+- _v1.1.0+_: Ability pop-ups in battle à la Black/White.
+- _v1.1.0+_: Moon Stones can be sold
+- _v1.1.3 only_: Super Kaizo mode
   - At the start of the game, Mom will prompt you to enable it optionally.
   - All trainers have Smart AI
   - Hidden item events and sparkles are deactivated, excluding the ones in dungeons (except renewable hidden items) and the ones before Roxanne (Emerald) and Mt. Moon (FireRed)
