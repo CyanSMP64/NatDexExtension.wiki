@@ -21,16 +21,11 @@ WIP - v1.2.0 changes todo
 - Several cutscenes are removed or sped up
 - When a Repel runs out, there is a prompt to use another
 - The Safari Zone step limit was increased to 9999
-- _v1.1.0+_: Hidden item sparkles
-   - _v1.1.x_: Sparkle once when the player gets close
-   - _v1.2.0+_: Sparkle continuously if on-screen until picked up
 - The sound of a bell ringing can be heard when Pickup activates. reimiDinkDonk
 - Increased the space of the Bag's Items pocket to:
   - _v1.0.x_: 60 items
   - _v1.1.0+_: 120 items
-- _v1.0.2+_: An in-game BGM toggle in the options menu
 - Faster battle engine
-- _v1.1.1+_: Faster fishing
 - Pokémon battle sprites have been updated to the DS style (D/P/Pt/HG/SS/B/W/B2/W2)
   - As of v1.1.1, this includes every gender difference
 - Pokémon party menu sprites have been updated to the 3DS style (X/Y/OR/AS/S/M/US/UM)
@@ -39,9 +34,45 @@ WIP - v1.2.0 changes todo
   - _v1.0.0+_: Shiny Stone, Dusk Stone, Dawn Stone, Ice Stone, Fairy Feather
   - _v1.1.0+_: Linking Cord, Razor Claw, Razor Fang, Dubious Disc
   - _v1.2.0+_: X Sp. Def
+    - X Sp. Defs are sold in select shops
   - _v1.2.0+_: Regional Mineral
     - When held by a certain Pokémon, this item enables them to undergo an evolution into their regional form instead of their native form. The item is consumed upon evolution.
     - The Pokémon that can utilize this item include: Pikachu, Exeggcute, Cubone, Koffing, Quilava, Mime Jr., Dewott, Petilil, Rufflet, Goomy, Bergmite, Dartrix
+- Impossible evolutions changed (see the [list of evolution methods as of v1.2.1](https://raw.githubusercontent.com/CyanSMP64/pokeemerald/ba22809220004ee277eb1f3cff7703e6caacb783/src/data/pokemon/evolution.h))
+- _v1.0.0-v1.0.1; v1.1.0+_: Every Pokémon gets at least one new move on evolution
+  - As of v1.1.0, this is handled by a randomizer setting.
+- _v1.0.2+_: In-game option for instant text
+  - _v1.0.0-v1.1.3_: Attempting to select the instant text option in the randomizer will cause the game to crash. This is an intentional measure to stop IronMON players from trying to use settings files from the core Tracker rather than the ones designed for Nat. Dex.
+  - _v1.2.0+_: Instant text option was removed from the randomizer
+- _v1.0.2+_: An in-game BGM toggle in the options menu
+- _v1.0.2+_: Move and ability names are modernized.
+  - _v1.2.0+_: Item names have also been modernized.
+- _v1.1.0+_: Ability pop-ups in battle à la Black/White.
+- _v1.1.0+_: Moon Stones can be sold
+- _v1.1.0+_: Held items that usually allow Pokémon to evolve through trade or by level-up, double as evolution stones, like in Pokémon Legends: Arceus.
+- _v1.1.0+_: Hidden item sparkles
+   - _v1.1.x_: Sparkle once when the player gets close
+   - _v1.2.0+_: Sparkle continuously if on-screen until picked up
+- _v1.1.1+_: Faster fishing
+- _v1.1.3 only_: Super Kaizo mode
+  - At the start of the game, Mom will prompt you to enable it optionally.
+  - All trainers have Smart AI
+  - Hidden item events and sparkles are deactivated, excluding the ones in dungeons (except renewable hidden items) and the ones before Roxanne (Emerald) and Mt. Moon (FireRed)
+  - Seashore House (Emerald) and every room on the S.S. Anne with Trainers (FireRed) are blocked off.
+  - (FireRed) Route 25 and Route 24 post Nugget Bridge are blocked off until the player has received the Cascade Badge
+  - (FireRed) Celadon Game Corner is blocked off until the player has received the Rainbow Badge
+- _v1.2.0+_: Deoxys can change form.
+  - By interacting with the meteorite in Prof. Cozmo's house in Fallarbor Town (Emerald), or the meteorite on display at Pewter City Museum (FireRed), Deoxys will react to the meteorite and change its form accordingly.
+- _v1.2.0+_: Burmy changes its form based on the terrain it last battled in.
+- _v1.2.0+_: Rotom can change form.
+  - By interacting with boxes in Oak's/Birch's Lab, a Rotom can change its form and learn a special move.
+  - These boxes will not trigger the form changing event until the first rival battle is completed.
+- _v1.2.0+_: Shaymin can change form.
+  - Shaymin will become Shaymin-S when the Gracidea (see below) is used on it and Shaymin is not frozen.
+  - Shaymin-S will revert to Land Forme Shaymin if it is frozen in battle, or withdrawn from the PC or daycare.
+- _v1.2.0+_: Hoopa can change form.
+  - Hoopa will become Hoopa-U when the Prison Bottle (see below) is used on it.
+  - Hoopa-U will revert to Hoopa Confined if it is withdrawn from the PC or daycare, or the Prison Bottle is used on it again.
 - New key items
   - _v1.2.0+_: Gracidea
     - Can be obtained in the Berry Master's house (Emerald) or in the Four Island Pokémon Center (FireRed) if you have a Shaymin in your party.
@@ -53,23 +84,115 @@ WIP - v1.2.0 changes todo
     - You will start the game with the Accelerator in your bag. It functions as a toggle to make the game run at double speed, in a similar vein to the Gen IV 60 FPS patches.
     - Some scenes, such as the title screen, end credits, and Berry Blender mini-game are not affected by the Accelerator.
     - Note: This is known to cause lag spikes in some NPC-heavy areas of the overworld.
-- _v1.1.0+_: Held items that usually allow Pokémon to evolve through trade or by level-up, double as evolution stones, like in Pokémon Legends: Arceus.
-- Impossible evolutions changed (see the [list of evolution methods as of v1.2.1](https://raw.githubusercontent.com/CyanSMP64/pokeemerald/ba22809220004ee277eb1f3cff7703e6caacb783/src/data/pokemon/evolution.h))
-- _v1.0.0-v1.0.1; v1.1.0+_: Every Pokémon gets at least one new move on evolution
-  - As of v1.1.0, this is handled by a randomizer setting.
-- _v1.0.2+_: In-game option for instant text
-  - _v1.0.0-v1.1.3_: Attempting to select the instant text option in the randomizer will cause the game to crash. This is an intentional measure to stop IronMON players from trying to use settings files from the core Tracker rather than the ones designed for Nat. Dex.
-  - _v1.2.0+_: Instant text option was removed from the randomizer
-- _v1.0.2+_: Move and ability names are modernized.
-- _v1.1.0+_: Ability pop-ups in battle à la Black/White.
-- _v1.1.0+_: Moon Stones can be sold
-- _v1.1.3 only_: Super Kaizo mode
-  - At the start of the game, Mom will prompt you to enable it optionally.
-  - All trainers have Smart AI
-  - Hidden item events and sparkles are deactivated, excluding the ones in dungeons (except renewable hidden items) and the ones before Roxanne (Emerald) and Mt. Moon (FireRed)
-  - Seashore House (Emerald) and every room on the S.S. Anne with Trainers (FireRed) are blocked off.
-  - (FireRed) Route 25 and Route 24 post Nugget Bridge are blocked off until the player has received the Cascade Badge
-  - (FireRed) Celadon Game Corner is blocked off until the player has received the Rainbow Badge
+<details>
+  <summary>v1.2.0+: The randomizer forces several species forms to share the same movesets, types, Abilities, and/or stats (Click to expand)</summary>
+
+- Updated species
+  - All Mega Evolutions and Primal Reversions
+    - All Mega Evolutions and Primal Reversions are forced to have the same movesets and HP stats as their base forms.
+  - Castform
+    - All Castform forms are forced to have the same stats, movesets and Abilities.
+  - Deoxys
+    - All Deoxys forms are forced to have the same types, Abilities and HP stats.
+  - Burmy
+    - Burmy-S and Burmy-T are forced to have the same stats, movesets, Abilities and types as Plant Cloak Burmy. This ensures the forms are mostly cosmetic bar their evolutions.
+  - Wormadam
+    - Wormadam-S and Wormadam-T are forced to have the same Abilities as Plant Cloak Wormadam.
+  - Rotom
+    - All Rotom forms are forced to have the same Abilities, movesets and HP stats as base Rotom.
+    - All Rotom appliance forms are forced to have the same stats as Rotom-H.
+  - Dialga and Palkia
+    - Dialga-O and Palkia-O are forced to have the same movesets, abilities and HP stats as their base forms.
+  - Giratina
+    - Giratina-O is forced to have the same movesets, types and HP stat as Altered Forme Giratina.
+  - Shaymin
+    - Shaymin-S is forced to have the same HP stat as Land Forme Shaymin.
+  - Basculin
+    - All Basculin forms are forced to have the same stats.
+    - Blue-Striped Basculin is forced to have the same moveset as Red-Striped Basculin.
+  - Tornadus, Thundurus, Landorus, Enamorus
+    - Their Therian Formes are forced to have the same movesets, types and HP stats as their Incarnate Formes.
+  - Kyurem
+    - Kyurem-B and Kyurem-W are forced to have the same HP stats as base Kyurem.
+  - Meloetta
+    - Meloetta-P is forced to have the same Abilities, movesets and HP stat as Aria Forme Meloetta.
+  - Greninja
+    - Greninja-A is forced to have the same movesets and HP stat as base Greninja.
+  - Floette
+    - Floette-E is forced to have the same Abilities as base Floette.
+  - Meowstic
+    - Meowstic-F and Meowstic-F-M are forced to have the same types and stats as Male Meowstic and Male Mega Meowstic respectively.
+    - Meowstic-F-M is forced to have the same Abilities as Male Mega Meowstic.
+  - Aegislash
+    - Aegislash-B is forced to have the same types, Abilities, movesets and HP stat as Shield Forme Aegislash.
+  - Pumpkaboo and Gourgeist
+    - All Pumpkaboo and Gourgeist forms are forced to have the same types, Abilities and movesets as their Medium Variety forms.
+  - Zygarde
+    - All Zygarde forms are forced to have the same movesets. 10% Forme Zygarde is forced to have the same Abilities as 50% Forme Zygarde.
+  - Hoopa
+    - Hoopa-U is forced to have the same Abilities and HP stat as Hoopa Confined.
+  - Oricorio
+    - All Oricorio forms are forced to have the same Abilities, movesets and stats.
+  - Wishiwashi
+    - Wishiwashi-S is forced to have the same types, Abilities, movesets and HP stat as Solo Form Wishiwashi.
+  - Minior
+    - Minior-C is forced to have the same types, Abilities, movesets and HP stat as Meteor Form Minior.
+  - Necrozma
+    - All Necrozma forms are forced to have the same movesets and HP stats. Dusk Mane and Dawn Wings Necrozma are forced to have the same Abilities as base Necrozma.
+  - Toxtricity
+    - Toxtricity-L is forced to have the same types and stats as Amped Form Toxtricity.
+  - Eiscue
+    - Eiscue-N is forced to have the same types, Abilities, movesets and HP stat as Ice Face Eiscue.
+  - Indeedee
+    - Indeedee-F is forced to have the same types as Male Indeedee.
+  - Zacian and Zamazenta
+    - Zacian-C and Zamazenta-C are forced to have the same Abilities, movesets and HP stats as their Hero of Many Battles forms.
+  - Eternatus
+    - Eternatus-E is forced to have the same types, Abilities and movesets as base Eternatus.
+  - Urshifu
+    - Urshifu-R is forced to have the same Abilities and stats as Single Strike Style Urshifu.
+  - Basculegion
+    - Basculegion-F is forced to have the same types, Abilities and movesets as Male Basculegion.
+  - Oinkologne
+    - Oinkologne-F is forced to have the same types as Male Oinkologne.
+  - Squawkabilly
+    - Yellow/White Plumage Squawkabilly is forced to have the same type, movesets and stats as Green/Blue Plumage Squawkabilly.
+  - Palafin
+    - Palafin-H is forced to have the same types, Abilities, movesets and HP stat as Zero Form Palafin.
+  - Gimmighoul
+    - Gimmighoul-R is forced to have the same types and movesets as Chest Form Gimmighoul.
+  - Ogerpon
+    - All Ogerpon forms are forced to have the same movesets and stats.
+  - Terapagos
+    - All Terapagos forms are forced to have the same types and movesets.
+
+</details>
+
+- _v1.2.0+_: Hidden [debug menu](https://github.com/CyanSMP64/NatDexExtension/wiki/Debug-menu)
+  - Intended to be used for non-IronMON challenges such as Nuzlocke or Soul Link for doing things such as generating Rare Candies or EV training.
+  - Using the debug menu in an IronMON run, outside of troubleshooting, is strictly disallowed.
+- _v1.2.0+_: Modern HM mode
+  - This is togglable in the options menu, in case you prefer Classic mode.
+  - Modern mode adds an HM menu to the start menu.
+  - To use HM moves in the overworld in Modern mode, you only need the HM and the respective Gym Badge.
+    - In Classic mode, you additionally need the field move on one of your Pokémon.
+  - If you have an HM move taught by means other than HM (see Randomizer section below), you will need the HM item to use it in the overworld. This was implemented to prevent breaks in story progression, such as skipping S.S. Anne if you have a Pokémon with Cut.
+- _v1.2.0+_: HM moves can now be forgotten at any time
+- _v1.2.0+_: NPC Trainers' Pokémon can have either of their two abilities if applicable, à la HG/SS.
+- _v1.2.0+_: NPC Trainers' Pokémon can have any Poké Ball.
+- _v1.2.0+_: NPC Trainers can use Shiny Pokémon. 1/256 chance. If the rival's starter is Shiny, it will stay Shiny for the entire run.
+  - This can be disabled in the randomizer
+- _v1.2.0+_: All NPC Trainers can use Pokémon of either gender
+- _v1.2.0+_: You can quickly run from wild battles using the B button, unless the wild Pokémon is Shiny.
+- _v1.2.0+_: You will receive one Premier Ball for every 10 Poké Balls of any type purchased in bulk.
+- _v1.2.0+_: Nicknames can be up to 12 characters long.
+- _v1.2.0+_: EVs per stat are capped at 252.
+- _v1.2.0+_: Vitamins can be used if a stat has 100 or more EVs.
+- _v1.2.0+_: Stats affected by nature are now coloured on the summary screen. Red = +10%; Blue = -10%
+- _v1.2.0+_: Low-health beep only loops three times
+- _v1.2.0+_: "É" and "é" characters added to the naming screen
+- _v1.2.0+_: Fix HP underflow due to evolution into a Pokémon with less base HP than the pre-evolution
+  - In the case that the evolution has less HP, its current HP will not decrease.
 
 ## Emerald
 - Diving speed is doubled
@@ -80,8 +203,13 @@ WIP - v1.2.0 changes todo
 - The player will receive both the Mach and Acro Bike at once
 - An NPC in Oldale Town was modified to max out your Pokémon's friendship. It can only be used once per save file.
   - Please note that this is against the spirit of IronMON and should only be used if you are fully aware of it.
-- There is a Nurse stationed in Petalburg Woods. She will only heal your party if none of your Pokémon are poisoned.
+- There are Nurses stationed in the overworld. They will only heal your Pokémon if none of the Pokémon in your party are poisoned.
+  - _v1.0.0-v1.2.0_: Located in Petalburg Woods
+  - _v1.2.1+_: Located in Route 104 (south) and Route 116
 - Despite the removal and/or truncation of most cutscenes, you will not be warped to the Lab after the first rival battle if you win while poisoned.
+- _v1.2.0+_: You are required to have at least two Pokémon in your party to access Mossdeep Gym.
+- _v1.2.0+_: Black-out money loss calculation ported from FR/LG
+- _v1.2.0+_: You can run in Pacifidlog Town and on the bridges in Fortree City.
 
 ## FireRed
 - Item balls containing TMs appear yellow
@@ -93,17 +221,77 @@ WIP - v1.2.0 changes todo
 - An NPC in Viridian City was modified to max out your Pokémon's friendship. It can only be used once per save file.
   - Please note that this is against the spirit of IronMON and should only be used if you are fully aware of it.
 - There is a Nurse stationed in Viridian Forest. She will only heal your party if none of your Pokémon are poisoned.
-- The Move Reminder, located initially on Two Island, has moved to Celadon City. His house is west of the Pokémon Center.
-  - You couldn't enter this building in vanilla
+- The Move Reminder, originally located in Two Island, has moved to:
+  - _v1.1.x_: Celadon City, west of the Pokémon Center.
+  - _v1.2.0+_: Cinnabar Lab, in the R&D room.
 - A Hiker NPC outside Rock Tunnel will give out HM05 Flash.
-- Purchasing 10 Poké Balls at once will give you a free Premier Ball, à la Pokémon Emerald. (v1.1.1+)
+- _v1.1.1+_: Purchasing 10 Poké Balls at once will give you a free Premier Ball, à la Pokémon Emerald.
+  - As of v1.2.0 this has been overriden
+- _v1.2.0+_: Ability changes: Added outside-of-battle ability effects that were originally added in Emerald
+  - **Sand Veil**: Halves wild encounter rate in sandstorm areas, despite FR/LG having none
+  - **Static**: 50% chance to force Electric-type wild encounter
+  - **Compound Eyes**: Increases chance of wild Pokémon holding items
+  - **Intimidate & Keen Eye**: Halves wild encounter rate for Pokémon that would be 5 or more levels lower
+  - **Synchronize**: 50% chance to force wild encounter of the same nature
+  - **Magma Armor & Flame Body**: Halves number of egg cycles required to hatch eggs
+  - **Magnet Pull**: 50% chance to force Steel-type wild encounter on land
+  - **Pressure, Hustle & Vital Spirit**: 50% chance to force max level wild encounter
+    - Note: This only applies to level ranges of individual encounter slots, such as Surfing and fishing encounters.
+  - **Hyper Cutter**: Using Cut in the overworld removes a two-tile radius of tall grass
+  - **Pickup**: Ported the Pickup formula from Emerald. The item roster changes dynamically by the Pokémon's level.
+  - **Cute Charm**: 2/3 chance to force wild encounter of the opposite gender
+  - **Swarm**: Cries heard in the overworld play twice as frequently
+  - **Arena Trap**: Doubles wild encounter rate
+  - **White Smoke**: Halves wild encounter rate
+- _v1.2.0+_: Fix vanilla Unown crash. Unown can now spawn in the wild
+- _v1.2.0+_: Gift items from Professor Oak's aide (Everstone, Dowsing Machine, Amulet Coin, Exp. Share) are now given based on the number of Pokémon registered as caught in the National Pokédex, instead of the Kanto Pokédex.
+- _v1.2.0+_: On the S.S. Anne, the rooms are colour-coded based on the NPCs that are inside.
+  - Yellow indicates a room with Trainers
+  - Blue indicates a room with a Trainer that sees you immediately as you enter. Avoid entering these rooms before the rival battle!
+  - ![](https://i.postimg.cc/MZNkZP0d/pokefirered-rev1-0.png)
 
 ## Randomizer
 - The randomizer will natively scale the levels up to as high as 60%
-- The "Legendary" ban list now contains all Pokémon with 600 or more BST, excluding sub-600 BST Legendary and Mythical Pokémon. Meanwhile, the "Strong Legendary" ban list is the same, but without any non-Legendary, non-Mythical, or Pokémon with exactly 600 BST.
-  - The 600+ BST ban list changes to a 641+ BST ban list when "Randomize OTs" under the in-game trade section is unchecked. (v1.1.0+)
+- _v1.0.0-v1.1.3_: The "Legendary" ban list contains all Pokémon with 600 or more BST, excluding sub-600 BST Legendary and Mythical Pokémon. Meanwhile, the "Strong Legendary" ban list is the same, but without any non-Legendary, non-Mythical, or Pokémon with exactly 600 BST.
+  - _v1.1.x_: The 600+ BST ban list changes to a 641+ BST ban list when "Randomize OTs" under the in-game trade section is unchecked.
+  - _v1.2.0+_: This has been replaced (see below)
 - More options for limiting Pokémon
-  - All generations from 1 to 9 (v1.0.2+)
-  - Mega Evolved Pokémon (v1.1.0+)
-  - Eternamax Eternatus (v1.1.0+)
-  - Regional forms (v1.1.1+)
+  - _v1.0.2+_: All generations from 1 to 9
+  - _v1.1.0+_: Mega Evolved Pokémon
+  - _v1.1.0+_: Eternamax Eternatus
+  - _v1.1.1+_: Regional forms
+- _v1.2.0+_: HM moves can appear as level-up moves, as TM moves, as Tutor moves and as egg moves
+- _v1.2.0+_: Certain forms of Pokémon have weighted probabilities of appearing, for example all four forms of Gourgeist combined has the same probability as most other Pokémon. This also applies to gendered forms such as Meowstic.
+- _v1.2.0+_: Added a new option: Pokémon Evolutions -> Same Typing -> Match Post-Evolution Typing
+  - Uses the post-evolution typing to determine the typing of the random evolution. For example, it lets a Pikachu holding a Regional Mineral evolve into either an Electric- or Psychic-type, instead of only an Electric-type.
+  - This option is enabled by default in all IronMON settings files. You can disable it if you prefer using the pre-evolution typing.
+- _v1.2.0+_: Random Evolution Every Level
+  - The evo-every-level logic is removed from the randomizer and instead handled by the game with a flag, so now the evolution is purely random with no loops. Like before, these random evolutions will only target Pokémon in the same Exp. curve.
+  - The evolution is purely random and handled by the in-game RNG, rather than the randomizer. So, there will be no evolution data in the randomizer logs
+- _v1.2.0+_: Added Smart AI Mode
+  - Self-explanatory. Gives Smart AI to all Trainers
+- _v1.2.0+_: Hidden Item Sparkles
+  - This is toggleable in the randomizer
+- _v1.2.0+_: Modern Exp Scale (experimental)
+  - Experience system introduced in Black & White where you gain more Exp. for defeating Pokémon that are a higher level than yours.
+  - The experience multiplier from defeating a Trainer's Pokémon is 1x (as of Gen VII+), instead of 1.5x.
+    - This will result in the amount of Exp. gained throughout a run being significantly lower, so consider this a "hard mode" of sorts.
+  - This is disabled in the settings files.
+- _v1.2.0+_: Force Highest Level Encounters
+  - Ported from something-smart's IronMON Randomizer. Disabled by default
+- _v1.2.0+_: The character limit for custom Trainer names was increased from 10 to 15
+- _v1.2.0+_: The character limit for custom Trainer classes was increased from 12 to 15
+- _v1.2.0+_: Custom Trainer names and classes can now contain Japanese characters.
+  - The control string `\c~` must precede any Japanese characters. If you want to switch back to English in the middle of a name, use `\c^`. Only hiragana, katakana, rōmaji, and the punctuation characters `！？。ー・⋯` are supported; kanji is not supported. Both the `\c~` and `\c^` control strings use up 2 character slots, so keep the character limit in mind.
+  - Usage example: `\c~はつねミク`, `\c~シ smile ツ`
+- _v1.2.0+_: The "Legendary" and "Strong Legendary" lists are no longer set based on BST, instead, using [Serebii's Legendary Pokémon list](https://www.serebii.net/pokemon/legendary.shtml) to categorize Legendary and Mythical Pokémon as "Strong Legendaries", with Sub-Legendary Pokémon being categorized as "Legendaries".
+  - **Warning: As a result of this, many unbanned species, including low BST species such as Cosmog/Cosmoem, are considered strong Legendaries/Mythicals. They will be on the Slow Exp. curve and will evolve into other strong Legendaries if they do evolve**
+    - this also means vigoroth can evolve into regigigas in kaizo now
+- _v1.2.0+_: Limiting the BST of wild Pokémon has become more user friendly.
+  - Instead of "Randomize in-game trade OTs" doubling as a BST limit toggle (off = 640; on = 599), this is now set in the Wild Pokémon tab. 
+    - You can also choose if you want to ban Pokémon categorized as "Only strong Legendaries and Mythicals", "All Legendaries and Mythicals", and "All Legendaries, Mythicals, UBs and Paradox".
+  - ![](https://i.postimg.cc/26McwfJK/image.png)
+- _v1.2.0+_: Randomizer now fails to load non-Gen 3 ROMs.
+- _v1.2.0+_: Randomizer now fails to load settings for the vanilla randomizer or earlier versions of the Nat. Dex randomizer.
+  - The settings string structure has changed in this version, so older settings strings/files would be incompatible anyway.
+- _v1.2.0+_: Removed redundant options
