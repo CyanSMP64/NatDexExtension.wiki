@@ -83,11 +83,10 @@ WIP - v1.2.0 changes todo
   - _v1.2.2+_: Accelerator
     - You will start the game with the Accelerator in your bag. It functions as a toggle to make the game run at double speed, in a similar vein to the Gen IV 60 FPS patches.
     - Some scenes, such as the title screen, end credits, and Berry Blender mini-game are not affected by the Accelerator.
-    - Note: This is known to cause lag spikes in some NPC-heavy areas of the overworld.
+    - Note: This is known to cause lag spikes in some NPC-heavy areas of the overworld, among other conditions.
 <details>
   <summary>v1.2.0+: The randomizer forces several species forms to share the same movesets, types, Abilities, and/or stats. The Tracker extension will automatically copy notes to shared forms if applicable. (Click to expand)</summary>
 
-- Updated species
   - All Mega Evolutions and Primal Reversions
     - All Mega Evolutions and Primal Reversions are forced to have the same movesets and HP stats as their base forms.
   - Castform
@@ -193,6 +192,12 @@ WIP - v1.2.0 changes todo
 - _v1.2.0+_: "É" and "é" characters added to the naming screen
 - _v1.2.0+_: Fix HP underflow due to evolution into a Pokémon with less base HP than the pre-evolution
   - In the case that the evolution has less HP, its current HP will not decrease.
+- _v1.2.2+_: Random Battle BGM
+  - This can be found in the in-game options menu, with the available options being "Default", "Contextual Random" and "Pure Random". This is set to "Contextual Random" by default.
+  - "Contextual Random" sets wild battles to only play wild battle themes, bosses to only play boss battle themes, etc.
+  - "Pure Random" gives each battle a completely random battle theme, regardless of context.
+  - Music from Pokémon Ruby/Sapphire/Emerald, FireRed/LeafGreen, Diamond/Pearl/Platinum, HeartGold/SoulSilver, Black/White, Black 2/White 2 are currently in the random battle music pool.
+
 
 ## Emerald
 - Diving speed is doubled
@@ -249,6 +254,7 @@ WIP - v1.2.0 changes todo
   - Yellow indicates a room with Trainers
   - Blue indicates a room with a Trainer that sees you immediately as you enter. Avoid entering these rooms before the rival battle!
   - ![](https://i.postimg.cc/MZNkZP0d/pokefirered-rev1-0.png)
+- _v1.2.2+_: Added every Eeveelution to the PC in Bill's Sea Cottage
 
 ## Randomizer
 - The randomizer will natively scale the levels up to as high as 60%
