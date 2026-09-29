@@ -1,5 +1,3 @@
-WIP - v1.2.0 changes todo
-
 ## General
 - Expanded Pokémon roster, including forms, up to:
   - _v1.0.x_: Scarlet/Violet DLC: The Teal Mask
