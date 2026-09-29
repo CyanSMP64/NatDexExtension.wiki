@@ -85,7 +85,7 @@ WIP - v1.2.0 changes todo
     - Some scenes, such as the title screen, end credits, and Berry Blender mini-game are not affected by the Accelerator.
     - Note: This is known to cause lag spikes in some NPC-heavy areas of the overworld.
 <details>
-  <summary>v1.2.0+: The randomizer forces several species forms to share the same movesets, types, Abilities, and/or stats (Click to expand)</summary>
+  <summary>v1.2.0+: The randomizer forces several species forms to share the same movesets, types, Abilities, and/or stats. The Tracker extension will automatically copy notes to shared forms if applicable. (Click to expand)</summary>
 
 - Updated species
   - All Mega Evolutions and Primal Reversions
