@@ -12,7 +12,7 @@
 
 ## v1.2.0
 - Having the Static Ability in the lead slot can cause glitch Pokémon to appear in the wild while Surfing.
-- If Fly is used from the HM menu in Modern HM mode after the party menu has been opened at least once and no one in the party knows Fly, the Trainer name or ID may corrupt and your Pokémon will stop obeying and gain boosted Exp as if it were a traded Pokémon.
+- If Fly is used from the HM menu in Modern HM mode after the party menu has been opened at least once, the Trainer name or ID may corrupt and your Pokémon will stop obeying and gain boosted Exp as if it were a traded Pokémon.
 
 ## v1.1.3
 - After defeating Erika, she gives TM19 and erroneously says it contains "GIGA DRAIN", as per the vanilla text. Check your bag for what TM19 actually contains.
