@@ -119,7 +119,6 @@
     - Floette-E is forced to have the same Abilities as base Floette.
   - Meowstic
     - Meowstic-F and Meowstic-F-M are forced to have the same types and stats as Male Meowstic and Male Mega Meowstic respectively.
-      - In v1.2.0-v1.2.1, due to an oversight, Meowstic-F-M has stats independent of Meowstic-F.
     - Meowstic-F-M is forced to have the same Abilities as Male Mega Meowstic.
   - Aegislash
     - Aegislash-B is forced to have the same types, Abilities, movesets and HP stat as Shield Forme Aegislash.
