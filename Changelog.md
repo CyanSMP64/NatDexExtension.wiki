@@ -1,3 +1,41 @@
+# v1.2.2
+November 7, 2026
+
+**General changes**:
+- Add a new key item: Accelerator
+  - You will start the game with the Accelerator in your bag. It functions as a toggle to make the game run at double speed, in a similar vein to the Gen IV 60 FPS patches.
+  - Some scenes, such as the title screen, end credits, and Berry Blender mini-game are not affected by the Accelerator.
+  - Note: There are known issues with the Accelerator. Namely, is known to cause lag spikes in some NPC-heavy areas of the overworld, especially when overworld weather is active. It is also known to cause damage taken from the last move to often not get recorded by the Tracker.
+- Random Battle BGM
+  - This can be found in the in-game options menu, with the available options being "Default", "Contextual Random" and "Pure Random". This is set to "Contextual Random" by default.
+  - "Contextual Random" sets wild battles to only play wild battle themes, bosses to only play boss battle themes, etc.
+  - "Pure Random" gives each battle a completely random battle theme, regardless of context.
+  - The random music pool currently includes 102 tracks from Pokémon Ruby/Sapphire/Emerald, FireRed/LeafGreen, Diamond/Pearl/Platinum, HeartGold/SoulSilver, Black/White, Black 2/White 2, Pokémon Mystery Dungeon: Explorers of Sky, and recreations of music from Pokémon Colosseum.
+  - Wild battles will not change music over the course of a run, only Trainer battles will have different music each battle.
+- Update Shiftry, Deoxys-Defense and Mega Garchomp Z sprites
+- Update Dazzling Gleam and Moonblast animation
+- Fix Safari Zone step counter not displaying all digits
+- Fix Sweet Scent showing a glitch Pokémon or Egg sprite when used in the overworld in Classic HM mode
+- Improved version mismatch error handling
+- Improved debug mode handling
+  - Toggleable flags such as "Encounters OFF" turn green/red immediately when enabled/disabled.
+
+**FireRed changes**:
+- Added every Eeveelution to the PC in Bill's Sea Cottage
+- Moved the old man in Viridian City one tile to the left
+- Fix a softlock during the post-game cutscene where Professor Oak upgrades the Pokédex after showing 60 Pokémon registered as caught.
+
+**Emerald changes**:
+- Add Safari Zone step counter
+- Fix Emerald's infamous broken RNG
+
+**Randomizer changes**:
+- Fix Mega Zygarde not copying base Zygarde's movesets
+
+**Tracker extension changes**:
+- Fix colour contrast of Gen 6+ Pokémon sprites. They now have pure black outlines to be consistent with Gen 1-5 and to stand out against the off-black default colour scheme of the Tracker. Especially several Pokémon from Sword/Shield were suffering from this.
+- Fix Shadow Sneak displaying as non-contact
+
 # v1.2.1
 June 29, 2026
 
