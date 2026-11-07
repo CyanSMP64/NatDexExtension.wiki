@@ -81,7 +81,7 @@
   - _v1.2.2+_: Accelerator
     - You will start the game with the Accelerator in your bag. It functions as a toggle to make the game run at double speed, in a similar vein to the Gen IV 60 FPS patches.
     - Some scenes, such as the title screen, end credits, and Berry Blender mini-game are not affected by the Accelerator.
-    - Note: This is known to cause lag spikes in some NPC-heavy areas of the overworld, among other conditions.
+    - Note: There are known issues with the Accelerator. Namely, is known to cause lag spikes in some NPC-heavy areas of the overworld, especially when overworld weather is active. It is also known to cause damage taken from the last move to often not get recorded by the Tracker.
 <details>
   <summary>v1.2.0+: The randomizer forces several species forms to share the same movesets, types, Abilities, and/or stats. The Tracker extension will automatically copy notes to shared forms if applicable. (Click to expand)</summary>
 
@@ -195,7 +195,8 @@
   - This can be found in the in-game options menu, with the available options being "Default", "Contextual Random" and "Pure Random". This is set to "Contextual Random" by default.
   - "Contextual Random" sets wild battles to only play wild battle themes, bosses to only play boss battle themes, etc.
   - "Pure Random" gives each battle a completely random battle theme, regardless of context.
-  - Music from Pokémon Ruby/Sapphire/Emerald, FireRed/LeafGreen, Diamond/Pearl/Platinum, HeartGold/SoulSilver, Black/White, Black 2/White 2 are currently in the random battle music pool.
+  - The random music pool currently includes 102 tracks from Pokémon Ruby/Sapphire/Emerald, FireRed/LeafGreen, Diamond/Pearl/Platinum, HeartGold/SoulSilver, Black/White, Black 2/White 2, Pokémon Mystery Dungeon: Explorers of Sky, and recreations of music from Pokémon Colosseum.
+  - Wild battles will not change music over the course of a run, only Trainer battles will have different music each battle.
 
 
 ## Emerald
