@@ -33,7 +33,6 @@ November 7, 2026
 - Fix Mega Zygarde not copying base Zygarde's movesets
 
 **Tracker extension changes**:
-- Fix colour contrast of Gen 6+ Pokémon sprites. They now have pure black outlines to be consistent with Gen 1-5 and to stand out against the off-black default colour scheme of the Tracker. Especially several Pokémon from Sword/Shield were suffering from this.
 - Fix Shadow Sneak displaying as non-contact
 
 # v1.2.1
