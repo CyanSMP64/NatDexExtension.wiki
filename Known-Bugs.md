@@ -1,6 +1,5 @@
-## v1.0.0 to present
-- When Thunderbolt is used, the sound of the move may get stuck playing infinitely until the game is rebooted via either a soft or hard reset. [Clip](https://clips.twitch.tv/ChillyPeacefulDinosaurMVGame-v7zfogfi_ihKu8Rp)
-  - [This glitch also exists in every vanilla Gen 3 game.](https://bulbapedia.bulbagarden.net/wiki/List_of_battle_glitches_in_Generation_III#Stuck_audio_bug) I have put this up here only due to being reported multiple times. At the time of writing, there is no known fix to this.
+## v1.2.2
+- In FireRed only, if Accelerator is active, the summary screen UI doesn't fully load when viewing move info.
 
 ## v1.2.0 to v1.2.1
 - _(Fixed internally)_ In FireRed, you get softlocked in the cutscene where Oak upgrades your Pokédex after showing 60 or more Pokémon registered as caught.
@@ -8,6 +7,10 @@
 - _(Fixed internally)_ Shadow Sneak erroneously displays as a non-contact move on the Tracker
 - _(Fixed internally)_ The randomizer does not correctly copy Zygarde's moveset to Mega Zygarde due to an oversight
 - _(Fixed internally)_ When Present is used against a 1/2x resisted target (a Rock- or Steel-type), the effectiveness message "It's mostly ineffective…" will erroneously appear. Likewise if move types are randomized and Present is used against a 2x weak target, the effectiveness message "It's extremely effective!" will appear. These do not affect damage calculation, it is purely a visual error.
+
+## v1.0.0 to v1.2.1
+- When Thunderbolt is used, the sound of the move may get stuck playing infinitely until the game is rebooted via either a soft or hard reset. [Clip](https://clips.twitch.tv/ChillyPeacefulDinosaurMVGame-v7zfogfi_ihKu8Rp)
+  - [This glitch also exists in every vanilla Gen 3 game.](https://bulbapedia.bulbagarden.net/wiki/List_of_battle_glitches_in_Generation_III#Stuck_audio_bug) I have put this up here only due to being reported multiple times. At the time of writing, there is no known fix to this.
 
 ## v1.2.0
 - Having the Static Ability in the lead slot can cause glitch Pokémon to appear in the wild while Surfing.
