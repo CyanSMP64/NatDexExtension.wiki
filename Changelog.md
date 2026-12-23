@@ -1,3 +1,16 @@
+# v1.2.3
+December 23, 2026
+
+**General changes**:
+- Thick Club now doubles Alolan Marowak's Attack stat
+
+**FireRed changes**:
+- Fix evolution stones not working until the player has received the Pokédex
+- Fix summary screen move info UI with Accelerator
+
+**Tracker extension changes**:
+- Fix colour contrast of Gen 6+ Pokémon sprites. They now have pure black outlines to be consistent with Gen 1-5 and to stand out against the off-black default colour scheme of the Tracker. Especially several Pokémon from Sword/Shield were suffering from this.
+
 # v1.2.2
 November 7, 2026
 
